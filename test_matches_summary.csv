@@ -1,0 +1,881 @@
+match_id,match_type,season,competition,teams,venue,city,toss_winner,toss_decision,winner,margin_runs,margin_wickets,player_of_match
+1000851,Test,2016/17,,"Australia, South Africa",Western Australia Cricket Association Ground,Perth,South Africa,bat,South Africa,177.0,,K Rabada
+1000853,Test,2016/17,,"Australia, South Africa",Bellerive Oval,Hobart,South Africa,field,South Africa,80.0,,KJ Abbott
+1000855,Test,2016/17,,"Australia, South Africa",Adelaide Oval,,South Africa,bat,Australia,,7.0,UT Khawaja
+1000881,Test,2016/17,,"Australia, Pakistan","Brisbane Cricket Ground, Woolloongabba",Brisbane,Australia,bat,Australia,39.0,,Asad Shafiq
+1000883,Test,2016/17,,"Australia, Pakistan",Melbourne Cricket Ground,,Pakistan,bat,Australia,18.0,,SPD Smith
+1000885,Test,2016/17,,"Australia, Pakistan",Sydney Cricket Ground,,Australia,bat,Australia,220.0,,DA Warner
+1019985,Test,2016/17,,"New Zealand, Bangladesh",Basin Reserve,Wellington,New Zealand,field,New Zealand,,7.0,TWM Latham
+1019987,Test,2016/17,,"New Zealand, Bangladesh",Hagley Oval,Christchurch,New Zealand,field,New Zealand,,9.0,TG Southee
+1019993,Test,2016/17,,"New Zealand, Pakistan",Hagley Oval,Christchurch,New Zealand,field,New Zealand,,8.0,C de Grandhomme
+1019995,Test,2016/17,,"New Zealand, Pakistan",Seddon Park,Hamilton,Pakistan,field,New Zealand,138.0,,TG Southee
+1020041,Test,2016/17,,"New Zealand, South Africa",University Oval,Dunedin,South Africa,bat,,,,D Elgar
+1020043,Test,2016/17,,"New Zealand, South Africa",Basin Reserve,Wellington,South Africa,field,South Africa,,8.0,KA Maharaj
+1020045,Test,2016/17,,"New Zealand, South Africa",Seddon Park,Hamilton,South Africa,bat,,,,KS Williamson
+1022593,Test,2016,,"West Indies, India","Sir Vivian Richards Stadium, North Sound",Antigua,India,bat,India,92.0,,R Ashwin
+1022595,Test,2016,,"West Indies, India","Sabina Park, Kingston",Jamaica,West Indies,bat,,,,RL Chase
+1022597,Test,2016,,"West Indies, India","Darren Sammy National Cricket Stadium, Gros Islet",St Lucia,West Indies,field,India,237.0,,R Ashwin
+1022599,Test,2016,,"West Indies, India","Queen's Park Oval, Port of Spain",Trinidad,West Indies,bat,,,,
+1024041,Test,2016,,"Zimbabwe, New Zealand",Queens Sports Club,Bulawayo,Zimbabwe,bat,New Zealand,117.0,,LRPL Taylor
+1024043,Test,2016,,"Zimbabwe, New Zealand",Queens Sports Club,Bulawayo,New Zealand,bat,New Zealand,254.0,,KS Williamson
+1029825,Test,2016/17,,"Bangladesh, England",Zahur Ahmed Chowdhury Stadium,Chittagong,England,bat,England,22.0,,BA Stokes
+1029827,Test,2016/17,,"Bangladesh, England",Shere Bangla National Stadium,Mirpur,Bangladesh,bat,Bangladesh,108.0,,Mehedi Hasan Miraz
+1030213,Test,2016/17,,"India, New Zealand",Green Park,Kanpur,India,bat,India,197.0,,RA Jadeja
+1030215,Test,2016/17,,"India, New Zealand",Eden Gardens,Kolkata,India,bat,India,178.0,,WP Saha
+1030217,Test,2016/17,,"India, New Zealand",Holkar Cricket Stadium,Indore,India,bat,India,321.0,,R Ashwin
+1031437,Test,2017,,"England, South Africa",Lord's,London,England,bat,England,211.0,,MM Ali
+1031439,Test,2017,,"South Africa, England",Trent Bridge,Nottingham,South Africa,bat,South Africa,340.0,,VD Philander
+1031441,Test,2017,,"England, South Africa",Kennington Oval,London,England,bat,England,239.0,,BA Stokes
+1031443,Test,2017,,"England, South Africa",Old Trafford,Manchester,England,bat,England,177.0,,MM Ali
+1031659,Test,2017,,"England, West Indies",Edgbaston,Birmingham,England,bat,England,209.0,,AN Cook
+1031661,Test,2017,,"England, West Indies",Headingley,Leeds,England,bat,West Indies,,5.0,SD Hope
+1031663,Test,2017,,"West Indies, England",Lord's,London,West Indies,bat,England,,9.0,BA Stokes
+1034809,Test,2016/17,,"India, England",Saurashtra Cricket Association Stadium,Rajkot,England,bat,,,,MM Ali
+1034811,Test,2016/17,,"India, England",Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,India,bat,India,246.0,,V Kohli
+1034813,Test,2016/17,,"India, England","Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,England,bat,India,,8.0,RA Jadeja
+1034815,Test,2016/17,,"India, England",Wankhede Stadium,Mumbai,England,bat,India,36.0,,V Kohli
+1034817,Test,2016/17,,"India, England","MA Chidambaram Stadium, Chepauk",Chennai,England,bat,India,75.0,,KK Nair
+1041761,Test,2016/17,,"India, Bangladesh","Rajiv Gandhi International Stadium, Uppal",Hyderabad,India,bat,India,208.0,,V Kohli
+1050229,Test,2016/17,,"Pakistan, West Indies",Dubai International Cricket Stadium,,Pakistan,bat,Pakistan,56.0,,Azhar Ali
+1050231,Test,2016/17,,"Pakistan, West Indies",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,bat,Pakistan,133.0,,Yasir Shah
+1050233,Test,2016/17,,"Pakistan, West Indies",Sharjah Cricket Stadium,,Pakistan,bat,West Indies,,5.0,KC Brathwaite
+1059702,Test,2016/17,,"Zimbabwe, Sri Lanka",Harare Sports Club,,Sri Lanka,bat,Sri Lanka,225.0,,AG Cremer
+1059703,Test,2016/17,,"Zimbabwe, Sri Lanka",Harare Sports Club,,Zimbabwe,field,Sri Lanka,257.0,,HMRKB Herath
+1062573,Test,2016/17,,"India, Australia",Maharashtra Cricket Association Stadium,Pune,Australia,bat,Australia,333.0,,SNJ O'Keefe
+1062574,Test,2016/17,,"India, Australia",M Chinnaswamy Stadium,Bengaluru,India,bat,India,75.0,,KL Rahul
+1062575,Test,2016/17,,"India, Australia",JSCA International Stadium Complex,Ranchi,Australia,bat,,,,CA Pujara
+1062576,Test,2016/17,,"India, Australia",Himachal Pradesh Cricket Association Stadium,Dharamsala,Australia,bat,India,,8.0,RA Jadeja
+1072305,Test,2017/18,,"England, Australia","Brisbane Cricket Ground, Woolloongabba",Brisbane,England,bat,Australia,,10.0,SPD Smith
+1072306,Test,2017/18,,"Australia, England",Adelaide Oval,,England,field,Australia,120.0,,SE Marsh
+1072307,Test,2017/18,,"England, Australia",W.A.C.A. Ground,Perth,England,bat,Australia,41.0,,SPD Smith
+1072308,Test,2017/18,,"Australia, England",Melbourne Cricket Ground,,Australia,bat,,,,AN Cook
+1072309,Test,2017/18,,"England, Australia",Sydney Cricket Ground,,England,bat,Australia,123.0,,PJ Cummins
+1075502,Test,2017/18,,"South Africa, Bangladesh",Senwes Park,Potchefstroom,Bangladesh,field,South Africa,333.0,,D Elgar
+1075503,Test,2017/18,,"South Africa, Bangladesh",Mangaung Oval,Bloemfontein,Bangladesh,field,South Africa,254.0,,K Rabada
+1075982,Test,2017/18,,"Australia, South Africa",Kingsmead,Durban,Australia,bat,Australia,118.0,,MA Starc
+1075983,Test,2017/18,,"Australia, South Africa",St George's Park,Port Elizabeth,Australia,bat,South Africa,,6.0,K Rabada
+1075984,Test,2017/18,,"South Africa, Australia",Newlands,Cape Town,South Africa,bat,South Africa,322.0,,M Morkel
+1075985,Test,2017/18,,"South Africa, Australia",The Wanderers Stadium,Johannesburg,South Africa,bat,South Africa,492.0,,VD Philander
+1077953,Test,2017,,"West Indies, Pakistan","Sabina Park, Kingston",Jamaica,Pakistan,field,Pakistan,,7.0,Yasir Shah
+1077954,Test,2017,,"West Indies, Pakistan","Kensington Oval, Bridgetown",Barbados,West Indies,bat,West Indies,106.0,,ST Gabriel
+1077955,Test,2017,,"West Indies, Pakistan","Windsor Park, Roseau",Dominica,West Indies,field,Pakistan,101.0,,RL Chase
+1083444,Test,2016/17,,"Sri Lanka, Bangladesh",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,259.0,,BKG Mendis
+1083445,Test,2016/17,,"Sri Lanka, Bangladesh",P Sara Oval,Colombo,Sri Lanka,bat,Bangladesh,,4.0,Tamim Iqbal
+1086066,Test,2017/18,,"England, Australia","North Sydney Oval, Sydney",Sydney,England,bat,,,,EA Perry
+1104284,Test,2017,,"Bangladesh, Australia","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,bat,Bangladesh,20.0,,Shakib Al Hasan
+1104285,Test,2017,,"Bangladesh, Australia",Zahur Ahmed Chowdhury Stadium,Chattogram,Bangladesh,bat,Australia,,7.0,NM Lyon
+1104483,Test,2017,,"Zimbabwe, Sri Lanka","R.Premadasa Stadium, Khettarama",Colombo,Zimbabwe,bat,Sri Lanka,,4.0,DAS Gunaratne
+1109602,Test,2017,,"India, Sri Lanka",Galle International Stadium,,India,bat,India,304.0,,S Dhawan
+1109603,Test,2017,,"India, Sri Lanka",Sinhalese Sports Club Ground,Colombo,India,bat,India,53.0,,RA Jadeja
+1109604,Test,2017,,"India, Sri Lanka",Pallekele International Cricket Stadium,,India,bat,India,171.0,,HH Pandya
+1115780,Test,2017/18,,"England, New Zealand",Eden Park,Auckland,New Zealand,field,New Zealand,49.0,,TA Boult
+1115781,Test,2017/18,,"England, New Zealand",Hagley Oval,Christchurch,New Zealand,field,,,,TG Southee
+1115793,Test,2017/18,,"West Indies, New Zealand",Basin Reserve,Wellington,New Zealand,field,New Zealand,67.0,,N Wagner
+1115794,Test,2017/18,,"New Zealand, West Indies",Seddon Park,Hamilton,West Indies,field,New Zealand,240.0,,LRPL Taylor
+1119535,Test,2018,,"England, Pakistan",Lord's,London,England,bat,Pakistan,,9.0,Mohammad Abbas
+1119536,Test,2018,,"Pakistan, England",Headingley,Leeds,Pakistan,bat,England,55.0,,JC Buttler
+1119549,Test,2018,,"England, India",Edgbaston,Birmingham,England,bat,England,31.0,,SM Curran
+1119550,Test,2018,,"India, England",Lord's,London,England,field,England,159.0,,CR Woakes
+1119551,Test,2018,,"India, England",Trent Bridge,Nottingham,England,field,India,203.0,,V Kohli
+1119552,Test,2018,,"England, India",The Rose Bowl,Southampton,England,bat,England,60.0,,MM Ali
+1119553,Test,2018,,"England, India",Kennington Oval,London,England,bat,England,118.0,,AN Cook
+1120284,Test,2017/18,,"Sri Lanka, Pakistan",Sheikh Zayed Stadium,Abu Dhabi,Sri Lanka,bat,Sri Lanka,21.0,,HMRKB Herath
+1120285,Test,2017/18,,"Sri Lanka, Pakistan",Dubai International Cricket Stadium,,Sri Lanka,bat,Sri Lanka,68.0,,FDM Karunaratne
+1122276,Test,2017/18,,"South Africa, India",Newlands,Cape Town,South Africa,bat,South Africa,72.0,,VD Philander
+1122277,Test,2017/18,,"South Africa, India",SuperSport Park,Centurion,South Africa,bat,South Africa,135.0,,L Ngidi
+1122278,Test,2017/18,,"India, South Africa",The Wanderers Stadium,Johannesburg,India,bat,India,63.0,,B Kumar
+1122310,Test,2017/18,,"South Africa, Zimbabwe","St George's Park, Port Elizabeth",Port Elizabeth,South Africa,bat,South Africa,120.0,,AK Markram
+1122723,Test,2017/18,,"India, Sri Lanka",Eden Gardens,Kolkata,Sri Lanka,field,,,,B Kumar
+1122724,Test,2017/18,,"Sri Lanka, India","Vidarbha Cricket Association Stadium, Jamtha",Nagpur,Sri Lanka,bat,India,239.0,,V Kohli
+1122725,Test,2017/18,,"India, Sri Lanka",Arun Jaitley Stadium,Delhi,India,bat,,,,V Kohli
+1122886,Test,2017/18,,"West Indies, Zimbabwe",Queens Sports Club,Bulawayo,West Indies,bat,West Indies,117.0,,D Bishoo
+1122887,Test,2017/18,,"Zimbabwe, West Indies",Queens Sports Club,Bulawayo,Zimbabwe,bat,,,,Sikandar Raza
+1127284,Test,2018,,"Ireland, Pakistan","The Village, Malahide",Dublin,Ireland,field,Pakistan,,5.0,KJ O'Brien
+1130744,Test,2017/18,,"Bangladesh, Sri Lanka",Zahur Ahmed Chowdhury Stadium,Chattogram,Bangladesh,bat,,,,Mominul Haque
+1130745,Test,2017/18,,"Sri Lanka, Bangladesh","Shere Bangla National Stadium, Mirpur",Dhaka,Sri Lanka,bat,Sri Lanka,215.0,,ARS Silva
+1135149,Test,2018,,"West Indies, Sri Lanka","Queen's Park Oval, Port of Spain",Trinidad,West Indies,bat,West Indies,226.0,,SO Dowrich
+1135150,Test,2018,,"Sri Lanka, West Indies","Daren Sammy National Cricket Stadium, Gros Islet",St Lucia,Sri Lanka,bat,,,,ST Gabriel
+1135151,Test,2018,,"West Indies, Sri Lanka","Kensington Oval, Bridgetown",Barbados,West Indies,bat,Sri Lanka,,4.0,JO Holder
+1140385,Test,2018/19,,"England, Sri Lanka",Galle International Stadium,,England,bat,England,211.0,,BT Foakes
+1140386,Test,2018/19,,"England, Sri Lanka",Pallekele International Cricket Stadium,,England,bat,England,57.0,,JE Root
+1140387,Test,2018/19,,"England, Sri Lanka",Sinhalese Sports Club Ground,Colombo,England,bat,England,42.0,,JM Bairstow
+1142581,Test,2018,,"Sri Lanka, South Africa",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,278.0,,FDM Karunaratne
+1142582,Test,2018,,"Sri Lanka, South Africa",Sinhalese Sports Club Ground,Colombo,Sri Lanka,bat,Sri Lanka,199.0,,FDM Karunaratne
+1144153,Test,2018/19,,"South Africa, Pakistan",SuperSport Park,Centurion,Pakistan,bat,South Africa,,6.0,D Olivier
+1144154,Test,2018/19,,"South Africa, Pakistan",Newlands,Cape Town,South Africa,field,South Africa,,9.0,F du Plessis
+1144155,Test,2018/19,,"South Africa, Pakistan",The Wanderers Stadium,Johannesburg,South Africa,bat,South Africa,107.0,,Q de Kock
+1144164,Test,2018/19,,"South Africa, Sri Lanka",Kingsmead,Durban,Sri Lanka,field,Sri Lanka,,1.0,MDKJ Perera
+1144165,Test,2018/19,,"South Africa, Sri Lanka",St George's Park,Port Elizabeth,South Africa,bat,Sri Lanka,,8.0,BKG Mendis
+1144993,Test,2018/19,,"India, Australia",Adelaide Oval,,India,bat,India,31.0,,CA Pujara
+1144994,Test,2018/19,,"Australia, India",Perth Stadium,,Australia,bat,Australia,146.0,,NM Lyon
+1144995,Test,2018/19,,"Australia, India",Melbourne Cricket Ground,Melbourne,India,bat,India,137.0,,JJ Bumrah
+1144996,Test,2018/19,,"Australia, India",Sydney Cricket Ground,Sydney,India,bat,,,,CA Pujara
+1145000,Test,2018/19,,"Australia, Sri Lanka","Brisbane Cricket Ground, Woolloongabba",Brisbane,Sri Lanka,bat,Australia,40.0,,PJ Cummins
+1145001,Test,2018/19,,"Australia, Sri Lanka",Manuka Oval,Canberra,Australia,bat,Australia,366.0,,MA Starc
+1146717,Test,2018,,"Bangladesh, West Indies",Sir Vivian Richards Stadium,North Sound,West Indies,field,West Indies,219.0,,KAJ Roach
+1146718,Test,2018,,"West Indies, Bangladesh","Sabina Park, Kingston",Jamaica,Bangladesh,field,West Indies,166.0,,JO Holder
+1152839,Test,2019,,"England, Ireland",Lord's,London,England,bat,England,143.0,,MJ Leach
+1152846,Test,2019,,"England, Australia",Edgbaston,Birmingham,Australia,bat,Australia,251.0,,SPD Smith
+1152847,Test,2019,,"England, Australia",Lord's,London,Australia,field,,,,BA Stokes
+1152848,Test,2019,,"England, Australia",Headingley,Leeds,England,field,England,,1.0,BA Stokes
+1152849,Test,2019,,"England, Australia",Old Trafford,Manchester,Australia,bat,Australia,185.0,,SPD Smith
+1152850,Test,2019,,"England, Australia",Kennington Oval,London,Australia,field,England,135.0,,JC Archer
+1153311,Test,2018/19,,"Bangladesh, West Indies",Zahur Ahmed Chowdhury Stadium,Chattogram,Bangladesh,bat,Bangladesh,64.0,,Mominul Haque
+1153312,Test,2018/19,,"Bangladesh, West Indies","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,bat,Bangladesh,184.0,,Mehedi Hasan Miraz
+1153639,Test,2018/19,,"Zimbabwe, Bangladesh",Sylhet International Cricket Stadium,,Zimbabwe,bat,Zimbabwe,151.0,,SC Williams
+1153640,Test,2018/19,,"Bangladesh, Zimbabwe","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,bat,Bangladesh,218.0,,Mushfiqur Rahim
+1153838,Test,2018/19,,"Sri Lanka, New Zealand","Basin Reserve, Wellington",Wellington,New Zealand,field,,,,TWM Latham
+1153839,Test,2018/19,,"New Zealand, Sri Lanka",Hagley Oval,Christchurch,Sri Lanka,field,New Zealand,423.0,,TG Southee
+1153847,Test,2018/19,,"New Zealand, Bangladesh",Seddon Park,Hamilton,New Zealand,field,New Zealand,52.0,,KS Williamson
+1153848,Test,2018/19,,"New Zealand, Bangladesh",Basin Reserve,Wellington,New Zealand,field,New Zealand,12.0,,LRPL Taylor
+1157370,Test,2018/19,,"Pakistan, Australia",Dubai International Cricket Stadium,,Pakistan,bat,,,,UT Khawaja
+1157371,Test,2018/19,,"Pakistan, Australia",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,bat,Pakistan,373.0,,Mohammad Abbas
+1157381,Test,2018/19,,"New Zealand, Pakistan",Sheikh Zayed Stadium,Abu Dhabi,New Zealand,bat,New Zealand,4.0,,AY Patel
+1157382,Test,2018/19,,"Pakistan, New Zealand",Dubai International Cricket Stadium,,Pakistan,bat,Pakistan,16.0,,Yasir Shah
+1157383,Test,2018/19,,"New Zealand, Pakistan",Sheikh Zayed Stadium,Abu Dhabi,New Zealand,bat,New Zealand,123.0,,KS Williamson
+1157752,Test,2018/19,,"India, West Indies",Saurashtra Cricket Association Stadium,Rajkot,India,bat,India,272.0,,PP Shaw
+1157753,Test,2018/19,,"West Indies, India","Rajiv Gandhi International Stadium, Uppal",Hyderabad,West Indies,bat,India,,10.0,UT Yadav
+1158062,Test,2018/19,,"West Indies, England","Kensington Oval, Barbados",Bridgetown,West Indies,bat,West Indies,381.0,,JO Holder
+1158063,Test,2018/19,,"West Indies, England","Sir Vivian Richards Stadium, Antigua",North Sound,West Indies,field,West Indies,,10.0,KAJ Roach
+1158064,Test,2018/19,,"West Indies, England","Daren Sammy National Cricket Stadium, St Lucia",Gros Islet,West Indies,field,England,232.0,,MA Wood
+1168025,Test,2019,,"England, Australia",The Cooper Associates County Ground,Taunton,Australia,bat,,,,EA Perry
+1183530,Test,2019/20,,"Australia, Pakistan","Brisbane Cricket Ground, Woolloongabba",Brisbane,Pakistan,bat,Australia,5.0,,M Labuschagne
+1183531,Test,2019/20,,"Australia, Pakistan",Adelaide Oval,Adelaide,Australia,bat,Australia,48.0,,DA Warner
+1183532,Test,2019/20,,"Australia, New Zealand",Perth Stadium,Perth,Australia,bat,Australia,296.0,,MA Starc
+1183533,Test,2019/20,,"Australia, New Zealand",Melbourne Cricket Ground,Melbourne,New Zealand,field,Australia,247.0,,TM Head
+1183534,Test,2019/20,,"Australia, New Zealand",Sydney Cricket Ground,Sydney,Australia,bat,Australia,279.0,,M Labuschagne
+1185304,Test,2019/20,,"South Africa, England",SuperSport Park,Centurion,England,field,South Africa,107.0,,Q de Kock
+1185305,Test,2019/20,,"South Africa, England",Newlands,Cape Town,England,bat,England,189.0,,BA Stokes
+1185306,Test,2019/20,,"South Africa, England",St George's Park,Port Elizabeth,England,bat,England,53.0,,OJ Pope
+1185307,Test,2019/20,,"South Africa, England",The Wanderers Stadium,Johannesburg,England,bat,England,191.0,,MA Wood
+1187007,Test,2019/20,,"India, South Africa",Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Visakhapatnam,India,bat,India,203.0,,RG Sharma
+1187008,Test,2019/20,,"India, South Africa",Maharashtra Cricket Association Stadium,Pune,India,bat,India,137.0,,V Kohli
+1187009,Test,2019/20,,"India, South Africa",JSCA International Stadium Complex,Ranchi,India,bat,India,202.0,,RG Sharma
+1187016,Test,2019/20,,"India, Bangladesh",Holkar Cricket Stadium,Indore,Bangladesh,bat,India,130.0,,MA Agarwal
+1187017,Test,2019/20,,"India, Bangladesh",Eden Gardens,Kolkata,Bangladesh,bat,India,46.0,,I Sharma
+1187671,Test,2019/20,,"New Zealand, England",Bay Oval,Mount Maunganui,England,bat,New Zealand,65.0,,BJ Watling
+1187672,Test,2019/20,,"New Zealand, England",Seddon Park,Hamilton,England,field,,,,JE Root
+1187685,Test,2019/20,,"New Zealand, India",Basin Reserve,Wellington,New Zealand,field,New Zealand,,10.0,TG Southee
+1187686,Test,2019/20,,"New Zealand, India",Hagley Oval,Christchurch,New Zealand,field,New Zealand,,7.0,KA Jamieson
+1188628,Test,2019,,"West Indies, India","Sir Vivian Richards Stadium, Antigua",North Sound,West Indies,field,India,318.0,,AM Rahane
+1188629,Test,2019,,"West Indies, India","Sabina Park, Jamaica",Kingston,West Indies,field,India,257.0,,GH Vihari
+1192873,Test,2019,,"Sri Lanka, New Zealand",Galle International Stadium,Galle,New Zealand,bat,Sri Lanka,,6.0,FDM Karunaratne
+1192874,Test,2019,,"Sri Lanka, New Zealand",P Sara Oval,Colombo,Sri Lanka,bat,New Zealand,65.0,,TWM Latham
+1198241,Test,2020,,"Pakistan, England",Old Trafford,Manchester,Pakistan,bat,England,,3.0,CR Woakes
+1198242,Test,2020,,"Pakistan, England",The Rose Bowl,Southampton,Pakistan,bat,,,,Mohammad Rizwan
+1198243,Test,2020,,"England, Pakistan",The Rose Bowl,Southampton,England,bat,,,,Z Crawley
+1206635,Test,2019/20,,"Pakistan, Sri Lanka",Rawalpindi Cricket Stadium,Rawalpindi,Sri Lanka,bat,,,,Abid Ali
+1206636,Test,2019/20,,"Pakistan, Sri Lanka",National Stadium,Karachi,Pakistan,bat,Pakistan,263.0,,Abid Ali
+1212541,Test,2019/20,,"Zimbabwe, Sri Lanka",Harare Sports Club,Harare,Zimbabwe,bat,Sri Lanka,,10.0,AD Mathews
+1212542,Test,2019/20,,"Zimbabwe, Sri Lanka",Harare Sports Club,Harare,Zimbabwe,bat,,,,Sikandar Raza
+1213062,Test,2019/20,,"Pakistan, Bangladesh",Rawalpindi Cricket Stadium,Rawalpindi,Pakistan,field,Pakistan,44.0,,Naseem Shah
+1214666,Test,2019/20,,"Bangladesh, Zimbabwe","Shere Bangla National Stadium, Mirpur",Dhaka,Zimbabwe,bat,Bangladesh,106.0,,Mushfiqur Rahim
+1223869,Test,2020/21,,"India, Australia",Adelaide Oval,Adelaide,India,bat,Australia,,8.0,TD Paine
+1223870,Test,2020/21,,"Australia, India",Melbourne Cricket Ground,Melbourne,Australia,bat,India,,8.0,AM Rahane
+1223871,Test,2020/21,,"Australia, India",Sydney Cricket Ground,Sydney,Australia,bat,,,,SPD Smith
+1223872,Test,2020/21,,"Australia, India",Brisbane Cricket Ground,Brisbane,Australia,bat,India,,3.0,RR Pant
+1225247,Test,2020,,"England, West Indies",The Rose Bowl,Southampton,England,bat,West Indies,,4.0,ST Gabriel
+1225248,Test,2020,,"England, West Indies",Old Trafford,Manchester,West Indies,field,England,113.0,,BA Stokes
+1225249,Test,2020,,"England, West Indies",Old Trafford,Manchester,West Indies,field,England,269.0,,SCJ Broad
+1233957,Test,2020/21,,"New Zealand, West Indies",Seddon Park,Hamilton,West Indies,field,New Zealand,134.0,,KS Williamson
+1233958,Test,2020/21,,"New Zealand, West Indies",Basin Reserve,Wellington,West Indies,field,New Zealand,12.0,,HM Nicholls
+1233962,Test,2020/21,,"New Zealand, Pakistan",Bay Oval,Mount Maunganui,Pakistan,field,New Zealand,101.0,,KS Williamson
+1233963,Test,2020/21,,"Pakistan, New Zealand",Hagley Oval,Christchurch,New Zealand,field,New Zealand,176.0,,KA Jamieson
+1237356,Test,2020/21,,"Sri Lanka, South Africa",SuperSport Park,Centurion,Sri Lanka,bat,South Africa,45.0,,F du Plessis
+1237357,Test,2020/21,,"Sri Lanka, South Africa",The Wanderers Stadium,Johannesburg,Sri Lanka,bat,South Africa,,10.0,D Elgar
+1239543,Test,2021,,"England, India","Trent Bridge, Nottingham",Nottingham,England,bat,,,,JE Root
+1239544,Test,2021,,"India, England","Lord's, London",London,England,field,India,151.0,,KL Rahul
+1239545,Test,2021,,"India, England","Headingley, Leeds",Leeds,India,bat,England,76.0,,OE Robinson
+1239546,Test,2021,,"India, England","Kennington Oval, London",London,England,field,India,157.0,,RG Sharma
+1243015,Test,2020/21,,"Sri Lanka, England",Galle International Stadium,Galle,Sri Lanka,bat,England,,7.0,JE Root
+1243016,Test,2020/21,,"Sri Lanka, England",Galle International Stadium,Galle,Sri Lanka,bat,England,,6.0,JE Root
+1243017,Test,2020/21,,"South Africa, Pakistan",National Stadium,Karachi,South Africa,bat,Pakistan,,7.0,Fawad Alam
+1243018,Test,2020/21,,"Pakistan, South Africa",Rawalpindi Cricket Stadium,Rawalpindi,Pakistan,bat,Pakistan,95.0,,Hasan Ali
+1243384,Test,2020/21,,"England, India",MA Chidambaram Stadium,Chennai,England,bat,England,227.0,,JE Root
+1243385,Test,2020/21,,"India, England",MA Chidambaram Stadium,Chennai,India,bat,India,317.0,,R Ashwin
+1243386,Test,2020/21,,"England, India",Narendra Modi Stadium,Ahmedabad,England,bat,India,,10.0,AR Patel
+1243387,Test,2020/21,,"England, India",Narendra Modi Stadium,Ahmedabad,England,bat,India,25.0,,RR Pant
+1244025,Test,2020/21,,"Bangladesh, West Indies",Zahur Ahmed Chowdhury Stadium,Chattogram,Bangladesh,bat,West Indies,,3.0,KR Mayers
+1244026,Test,2020/21,,"West Indies, Bangladesh",Shere Bangla National Stadium,Dhaka,West Indies,bat,West Indies,17.0,,RRS Cornwall
+1249210,Test,2021,,"New Zealand, England","Lord's, London",London,New Zealand,bat,,,,DP Conway
+1249211,Test,2021,,"England, New Zealand","Edgbaston, Birmingham",Birmingham,England,bat,New Zealand,,8.0,MJ Henry
+1249875,Test,2021,,"India, New Zealand","The Rose Bowl, Southampton",Southampton,New Zealand,field,New Zealand,,8.0,KA Jamieson
+1252073,Test,2020/21,,"Sri Lanka, West Indies",Sir Vivian Richards Stadium,North Sound,West Indies,field,,,,NE Bonner
+1252074,Test,2020/21,,"West Indies, Sri Lanka",Sir Vivian Richards Stadium,North Sound,Sri Lanka,field,,,,KC Brathwaite
+1255828,Test,2021,,"Sri Lanka, Bangladesh",Pallekele International Cricket Stadium,Pallekele,Bangladesh,bat,,,,FDM Karunaratne
+1255829,Test,2021,,"Sri Lanka, Bangladesh",Pallekele International Cricket Stadium,Kandy,Sri Lanka,bat,Sri Lanka,209.0,,P Jayawickrama
+1256726,Test,2021/22,,"England, West Indies","Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,England,bat,,,,NE Bonner
+1256727,Test,2021/22,,"England, West Indies","Kensington Oval, Bridgetown, Barbados",Bridgetown,England,bat,,,,KC Brathwaite
+1256728,Test,2021/22,,"England, West Indies","National Cricket Stadium, St George's, Grenada",St George's,West Indies,field,West Indies,,10.0,J Da Silva
+1257186,Test,2021,,"Zimbabwe, Pakistan",Harare Sports Club,Harare,Zimbabwe,bat,Pakistan,116.0,,Hasan Ali
+1257187,Test,2021,,"Pakistan, Zimbabwe",Harare Sports Club,Harare,Pakistan,bat,Pakistan,147.0,,Abid Ali
+1260093,Test,2021,,"England, India","County Ground, Bristol",Bristol,England,bat,,,,Shafali Verma
+1263149,Test,2021,,"West Indies, South Africa","Daren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,West Indies,bat,South Africa,63.0,,Q de Kock
+1263150,Test,2021,,"South Africa, West Indies","Daren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,West Indies,field,South Africa,158.0,,K Rabada
+1263169,Test,2021,,"Pakistan, West Indies","Sabina Park, Kingston, Jamaica",Kingston,West Indies,field,West Indies,,1.0,JNT Seales
+1263170,Test,2021,,"Pakistan, West Indies","Sabina Park, Kingston, Jamaica",Kingston,West Indies,field,Pakistan,109.0,,Shaheen Shah Afridi
+1263462,Test,2021/22,,"England, Australia","Brisbane Cricket Ground, Woolloongabba, Brisbane",Brisbane,England,bat,Australia,,9.0,TM Head
+1263463,Test,2021/22,,"Australia, England",Adelaide Oval,Adelaide,Australia,bat,Australia,275.0,,M Labuschagne
+1263464,Test,2021/22,,"England, Australia",Melbourne Cricket Ground,Melbourne,Australia,field,Australia,14.0,,SM Boland
+1263465,Test,2021/22,,"Australia, England",Sydney Cricket Ground,Sydney,Australia,bat,,,,UT Khawaja
+1263466,Test,2021/22,,"Australia, England","Bellerive Oval, Hobart",Hobart,England,field,Australia,146.0,,TM Head
+1263571,Test,2021/22,,"Australia, England","Manuka Oval, Canberra",Canberra,England,field,,,,HC Knight
+1263620,Test,2021/22,,"India, Australia",Carrara Oval,Carrara,Australia,field,,,,S Mandhana
+1267676,Test,2021,,"Bangladesh, Zimbabwe",Harare Sports Club,Harare,Bangladesh,bat,Bangladesh,220.0,,Mahmudullah
+1276901,Test,2022,,"New Zealand, England","Lord's, London",London,New Zealand,bat,England,,5.0,JE Root
+1276902,Test,2022,,"New Zealand, England","Trent Bridge, Nottingham",Nottingham,England,field,England,,5.0,JM Bairstow
+1276903,Test,2022,,"New Zealand, England","Headingley, Leeds",Leeds,New Zealand,bat,England,,7.0,MJ Leach
+1276916,Test,2022,,"England, South Africa","Lord's, London",London,South Africa,field,South Africa,12.0,,K Rabada
+1276917,Test,2022,,"South Africa, England","Old Trafford, Manchester",Manchester,South Africa,bat,England,85.0,,BA Stokes
+1276918,Test,2022,,"South Africa, England","Kennington Oval, London",London,England,field,England,,9.0,OE Robinson
+1277079,Test,2021/22,,"India, South Africa","SuperSport Park, Centurion",Centurion,India,bat,India,113.0,,KL Rahul
+1277080,Test,2021/22,,"India, South Africa","The Wanderers Stadium, Johannesburg",Johannesburg,India,bat,South Africa,,7.0,D Elgar
+1277081,Test,2021/22,,"India, South Africa","Newlands, Cape Town",Cape Town,India,bat,South Africa,,7.0,KD Petersen
+1277100,Test,2021/22,,"South Africa, Bangladesh","Kingsmead, Durban",Durban,Bangladesh,field,South Africa,220.0,,KA Maharaj
+1277101,Test,2021/22,,"South Africa, Bangladesh","St George's Park, Port Elizabeth",Gqeberha,South Africa,bat,South Africa,332.0,,KA Maharaj
+1277977,Test,2021/22,,"Bangladesh, Pakistan","Zahur Ahmed Chowdhury Stadium, Chattogram",Chattogram,Bangladesh,bat,Pakistan,,8.0,Abid Ali
+1277978,Test,2021/22,,"Pakistan, Bangladesh","Shere Bangla National Stadium, Mirpur",Dhaka,Pakistan,bat,Pakistan,8.0,,Sajid Khan
+1278674,Test,2021/22,,"India, New Zealand","Green Park, Kanpur",Kanpur,India,bat,,,,SS Iyer
+1278675,Test,2021/22,,"India, New Zealand","Wankhede Stadium, Mumbai",Mumbai,India,bat,India,372.0,,MA Agarwal
+1278682,Test,2021/22,,"India, Sri Lanka","Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Chandigarh,India,bat,India,222.0,,RA Jadeja
+1278683,Test,2021/22,,"India, Sri Lanka","M Chinnaswamy Stadium, Bengaluru",Bengaluru,India,bat,India,238.0,,SS Iyer
+1288310,Test,2021/22,,"Pakistan, Australia",Rawalpindi Cricket Stadium,Rawalpindi,Pakistan,bat,,,,Imam-ul-Haq
+1288311,Test,2021/22,,"Australia, Pakistan","National Stadium, Karachi",Karachi,Australia,bat,,,,Babar Azam
+1288312,Test,2021/22,,"Australia, Pakistan","Gaddafi Stadium, Lahore",Lahore,Australia,bat,Australia,115.0,,PJ Cummins
+1288345,Test,2021/22,,"Sri Lanka, West Indies",Galle International Stadium,Galle,Sri Lanka,bat,Sri Lanka,187.0,,FDM Karunaratne
+1288346,Test,2021/22,,"Sri Lanka, West Indies",Galle International Stadium,Galle,Sri Lanka,bat,Sri Lanka,164.0,,DM de Silva
+1288979,Test,2021/22,,"New Zealand, Bangladesh","Bay Oval, Mount Maunganui",Mount Maunganui,Bangladesh,field,Bangladesh,,8.0,Ebadat Hossain
+1288980,Test,2021/22,,"New Zealand, Bangladesh","Hagley Oval, Christchurch",Christchurch,Bangladesh,field,New Zealand,117.0,,TWM Latham
+1288981,Test,2021/22,,"South Africa, New Zealand","Hagley Oval, Christchurch",Christchurch,New Zealand,field,New Zealand,276.0,,MJ Henry
+1288982,Test,2021/22,,"South Africa, New Zealand","Hagley Oval, Christchurch",Christchurch,South Africa,bat,South Africa,198.0,,K Rabada
+1301327,Test,2022,,"South Africa, England","The Cooper Associates County Ground, Taunton",Taunton,England,field,,,,NR Sciver
+1307301,Test,2022,,"Sri Lanka, Australia",Galle International Stadium,Galle,Sri Lanka,bat,Australia,,10.0,C Green
+1307302,Test,2022,,"Australia, Sri Lanka",Galle International Stadium,Galle,Australia,bat,Sri Lanka,39.0,,NGRP Jayasuriya
+1308488,Test,2022,,"Sri Lanka, Bangladesh","Zahur Ahmed Chowdhury Stadium, Chattogram",Chattogram,Sri Lanka,bat,,,,AD Mathews
+1308489,Test,2022,,"Bangladesh, Sri Lanka","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,bat,Sri Lanka,,10.0,AM Fernando
+1317147,Test,2022,,"Bangladesh, West Indies","Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,West Indies,field,West Indies,,7.0,KAJ Roach
+1317148,Test,2022,,"Bangladesh, West Indies","Daren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,West Indies,field,West Indies,,10.0,KR Mayers
+1317484,Test,2022/23,,"Australia, West Indies",Perth Stadium,Perth,Australia,bat,Australia,164.0,,M Labuschagne
+1317485,Test,2022/23,,"Australia, West Indies",Adelaide Oval,Adelaide,Australia,bat,Australia,419.0,,TM Head
+1317492,Test,2022/23,,"South Africa, Australia","Brisbane Cricket Ground, Woolloongabba, Brisbane",Brisbane,Australia,field,Australia,,6.0,TM Head
+1317493,Test,2022/23,,"South Africa, Australia",Melbourne Cricket Ground,Melbourne,Australia,field,Australia,182.0,,DA Warner
+1317494,Test,2022/23,,"Australia, South Africa",Sydney Cricket Ground,Sydney,Australia,bat,,,,UT Khawaja
+1320741,Test,2022,,"India, England","Edgbaston, Birmingham",Birmingham,England,field,England,,7.0,JM Bairstow
+1320953,Test,2022,,"Sri Lanka, Pakistan",Galle International Stadium,Galle,Sri Lanka,bat,Pakistan,,4.0,Abdullah Shafique
+1320954,Test,2022,,"Sri Lanka, Pakistan",Galle International Stadium,Galle,Sri Lanka,bat,Sri Lanka,246.0,,DM de Silva
+1322355,Test,2022/23,,"England, New Zealand","Bay Oval, Mount Maunganui",Mount Maunganui,New Zealand,field,England,267.0,,HC Brook
+1322356,Test,2022/23,,"England, New Zealand","Basin Reserve, Wellington",Wellington,New Zealand,field,New Zealand,1.0,,KS Williamson
+1322357,Test,2022/23,,"Sri Lanka, New Zealand","Hagley Oval, Christchurch",Christchurch,New Zealand,field,New Zealand,,2.0,DJ Mitchell
+1322358,Test,2022/23,,"New Zealand, Sri Lanka","Basin Reserve, Wellington",Wellington,Sri Lanka,field,New Zealand,58.0,,HM Nicholls
+1330871,Test,2022/23,,"England, Pakistan",Rawalpindi Cricket Stadium,Rawalpindi,England,bat,England,74.0,,OE Robinson
+1330872,Test,2022/23,,"England, Pakistan",Multan Cricket Stadium,Multan,England,bat,England,26.0,,HC Brook
+1330873,Test,2022/23,,"Pakistan, England","National Stadium, Karachi",Karachi,Pakistan,bat,England,,8.0,HC Brook
+1336043,Test,2023,,"England, Australia","Edgbaston, Birmingham",Birmingham,England,bat,Australia,,2.0,UT Khawaja
+1336044,Test,2023,,"Australia, England","Lord's, London",London,England,field,Australia,43.0,,SPD Smith
+1336045,Test,2023,,"Australia, England","Headingley, Leeds",Leeds,England,field,England,,3.0,MA Wood
+1336046,Test,2023,,"Australia, England","Old Trafford, Manchester",Manchester,England,field,,,,Z Crawley
+1336047,Test,2023,,"England, Australia","Kennington Oval, London",London,Australia,field,England,49.0,,CR Woakes
+1336073,Test,2023,,"Australia, England","Trent Bridge, Nottingham",Nottingham,Australia,bat,Australia,89.0,,A Gardner
+1336127,Test,2023,,"Ireland, England","Lord's, London",London,England,field,England,,10.0,OJ Pope
+1339599,Test,2022/23,,"South Africa, West Indies","SuperSport Park, Centurion",Centurion,South Africa,bat,South Africa,87.0,,AK Markram
+1339600,Test,2022/23,,"South Africa, West Indies","The Wanderers Stadium, Johannesburg",Johannesburg,South Africa,bat,South Africa,284.0,,T Bavuma
+1339609,Test,2022/23,,"Pakistan, New Zealand","National Stadium, Karachi",Karachi,Pakistan,bat,,,,KS Williamson
+1339610,Test,2022/23,,"New Zealand, Pakistan","National Stadium, Karachi",Karachi,New Zealand,bat,,,,Sarfraz Ahmed
+1340848,Test,2022/23,,"India, Bangladesh","Zahur Ahmed Chowdhury Stadium, Chattogram",Chattogram,India,bat,India,188.0,,Kuldeep Yadav
+1340849,Test,2022/23,,"Bangladesh, India","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,bat,India,,3.0,R Ashwin
+1348652,Test,2022/23,,"Australia, India","Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Nagpur,Australia,bat,India,132.0,,RA Jadeja
+1348653,Test,2022/23,,"Australia, India","Arun Jaitley Stadium, Delhi",Delhi,Australia,bat,India,,6.0,RA Jadeja
+1348654,Test,2022/23,,"India, Australia","Holkar Cricket Stadium, Indore",Indore,India,bat,Australia,,9.0,NM Lyon
+1348655,Test,2022/23,,"Australia, India","Narendra Modi Stadium, Ahmedabad",Ahmedabad,Australia,bat,,,,V Kohli
+1350681,Test,2022/23,,"West Indies, Zimbabwe","Queens Sports Club, Bulawayo",Bulawayo,West Indies,bat,,,,T Chanderpaul
+1350682,Test,2022/23,,"Zimbabwe, West Indies","Queens Sports Club, Bulawayo",Bulawayo,Zimbabwe,bat,West Indies,4.0,,G Motie
+1355723,Test,2022/23,,"Ireland, Bangladesh","Shere Bangla National Stadium, Mirpur",Dhaka,Ireland,bat,Bangladesh,,7.0,Mushfiqur Rahim
+1358412,Test,2023,,"Australia, India","Kennington Oval, London",London,India,field,Australia,209.0,,TM Head
+1363447,Test,2023,,"Sri Lanka, Ireland",Galle International Stadium,Galle,Sri Lanka,bat,Sri Lanka,280.0,,NGRP Jayasuriya
+1363448,Test,2023,,"Ireland, Sri Lanka",Galle International Stadium,Galle,Ireland,bat,Sri Lanka,10.0,,NGRP Jayasuriya
+1375842,Test,2023/24,,"Australia, Pakistan",Perth Stadium,Perth,Australia,bat,Australia,360.0,,MR Marsh
+1375843,Test,2023/24,,"Australia, Pakistan",Melbourne Cricket Ground,Melbourne,Pakistan,field,Australia,79.0,,PJ Cummins
+1375844,Test,2023/24,,"Pakistan, Australia",Sydney Cricket Ground,Sydney,Pakistan,bat,Australia,,8.0,Aamer Jamal
+1375845,Test,2023/24,,"West Indies, Australia",Adelaide Oval,Adelaide,Australia,field,Australia,,10.0,TM Head
+1375846,Test,2023/24,,"West Indies, Australia","Brisbane Cricket Ground, Woolloongabba, Brisbane",Brisbane,West Indies,bat,West Indies,8.0,,S Joseph
+1375875,Test,2023/24,,"South Africa, Australia","Western Australia Cricket Association Ground, Perth",Perth,Australia,field,Australia,284.0,,A Sutherland
+1381212,Test,2023,,"West Indies, India","Windsor Park, Roseau, Dominica",Roseau,West Indies,bat,India,141.0,,YBK Jaiswal
+1381213,Test,2023,,"India, West Indies","Queen's Park Oval, Port of Spain, Trinidad",Port of Spain,West Indies,field,,,,Mohammed Siraj
+1385685,Test,2023,,"Sri Lanka, Pakistan",Galle International Stadium,Galle,Sri Lanka,bat,Pakistan,,4.0,Saud Shakeel
+1385686,Test,2023,,"Sri Lanka, Pakistan","Sinhalese Sports Club Ground, Colombo",Colombo,Sri Lanka,bat,Pakistan,222.0,,Abdullah Shafique
+1385691,Test,2024,,"West Indies, England","Lord's, London",London,England,field,England,114.0,,AAP Atkinson
+1385692,Test,2024,,"England, West Indies","Trent Bridge, Nottingham",Nottingham,West Indies,field,England,241.0,,OJ Pope
+1385693,Test,2024,,"West Indies, England","Edgbaston, Birmingham",Birmingham,West Indies,bat,England,,10.0,MA Wood
+1385694,Test,2024,,"Sri Lanka, England","Old Trafford, Manchester",Manchester,Sri Lanka,bat,England,,5.0,JL Smith
+1385695,Test,2024,,"England, Sri Lanka","Lord's, London",London,Sri Lanka,field,England,190.0,,AAP Atkinson
+1385696,Test,2024,,"England, Sri Lanka","Kennington Oval, London",London,Sri Lanka,field,Sri Lanka,,8.0,P Nissanka
+1387603,Test,2023/24,,"India, South Africa","SuperSport Park, Centurion",Centurion,South Africa,field,South Africa,32.0,,D Elgar
+1387604,Test,2023/24,,"South Africa, India","Newlands, Cape Town",Cape Town,South Africa,bat,India,,7.0,Mohammed Siraj
+1388221,Test,2023/24,,"New Zealand, South Africa","Bay Oval, Mount Maunganui",Mount Maunganui,South Africa,field,New Zealand,281.0,,R Ravindra
+1388222,Test,2023/24,,"South Africa, New Zealand","Seddon Park, Hamilton",Hamilton,South Africa,bat,New Zealand,,7.0,W O'Rourke
+1388226,Test,2023/24,,"Australia, New Zealand","Basin Reserve, Wellington",Wellington,New Zealand,field,Australia,172.0,,C Green
+1388227,Test,2023/24,,"New Zealand, Australia","Hagley Oval, Christchurch",Christchurch,Australia,field,Australia,,3.0,AT Carey
+1389399,Test,2023/24,,"England, India","Rajiv Gandhi International Stadium, Uppal, Hyderabad",Hyderabad,England,bat,England,28.0,,OJ Pope
+1389400,Test,2023/24,,"India, England","Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",Visakhapatnam,India,bat,India,106.0,,JJ Bumrah
+1389401,Test,2023/24,,"India, England","Saurashtra Cricket Association Stadium, Rajkot",Rajkot,India,bat,India,434.0,,RA Jadeja
+1389402,Test,2023/24,,"England, India","JSCA International Stadium Complex, Ranchi",Ranchi,England,bat,India,,5.0,Dhruv Jurel
+1389403,Test,2023/24,,"England, India","Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,England,bat,India,64.0,,Kuldeep Yadav
+1392691,Test,2025,,"England, Zimbabwe","Trent Bridge, Nottingham",Nottingham,Zimbabwe,field,England,45.0,,Shoaib Bashir
+1395703,Test,2023/24,,"Bangladesh, New Zealand",Sylhet International Cricket Stadium,Sylhet,Bangladesh,bat,Bangladesh,150.0,,Taijul Islam
+1395704,Test,2023/24,,"Bangladesh, New Zealand","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,bat,New Zealand,,4.0,GD Phillips
+1406076,Test,2023/24,,"India, England","Dr DY Patil Sports Academy, Mumbai",Navi Mumbai,India,bat,India,347.0,,DB Sharma
+1406077,Test,2023/24,,"Australia, India","Wankhede Stadium, Mumbai",Mumbai,Australia,bat,India,,8.0,S Rana
+1419830,Test,2023/24,,"Sri Lanka, Bangladesh",Sylhet International Cricket Stadium,Sylhet,Bangladesh,field,Sri Lanka,328.0,,DM de Silva
+1419831,Test,2023/24,,"Sri Lanka, Bangladesh","Zahur Ahmed Chowdhury Stadium, Chattogram",Chattogram,Sri Lanka,bat,Sri Lanka,192.0,,PHKD Mendis
+1426555,Test,2024/25,,"India, Australia",Perth Stadium,Perth,India,bat,India,295.0,,JJ Bumrah
+1426556,Test,2024/25,,"India, Australia",Adelaide Oval,Adelaide,India,bat,Australia,,10.0,TM Head
+1426557,Test,2024/25,,"Australia, India","Brisbane Cricket Ground, Woolloongabba, Brisbane",Brisbane,India,field,,,,TM Head
+1426558,Test,2024/25,,"Australia, India",Melbourne Cricket Ground,Melbourne,Australia,bat,Australia,184.0,,PJ Cummins
+1426559,Test,2024/25,,"India, Australia",Sydney Cricket Ground,Sydney,India,bat,Australia,,6.0,SM Boland
+1426629,Test,2024/25,,"England, Australia",Melbourne Cricket Ground,Melbourne,Australia,field,Australia,122.0,,A Sutherland
+1428554,Test,2024/25,,"New Zealand, England","Hagley Oval, Christchurch",Christchurch,England,field,England,,8.0,BA Carse
+1428555,Test,2024/25,,"England, New Zealand","Basin Reserve, Wellington",Wellington,New Zealand,field,England,323.0,,HC Brook
+1428556,Test,2024/25,,"New Zealand, England","Seddon Park, Hamilton",Hamilton,England,field,New Zealand,423.0,,MJ Santner
+1431085,Test,2024,,"Zimbabwe, Ireland","Civil Service Cricket Club, Stormont, Belfast",Belfast,Ireland,field,Ireland,,4.0,AR McBrine
+1432209,Test,2024/25,,"South Africa, Sri Lanka","Kingsmead, Durban",Durban,Sri Lanka,field,South Africa,233.0,,M Jansen
+1432210,Test,2024/25,,"South Africa, Sri Lanka","St George's Park, Gqeberha",Gqeberha,South Africa,bat,South Africa,109.0,,D Paterson
+1432217,Test,2024/25,,"Pakistan, South Africa","SuperSport Park, Centurion",Centurion,South Africa,field,South Africa,,2.0,AK Markram
+1432218,Test,2024/25,,"South Africa, Pakistan","Newlands, Cape Town",Cape Town,South Africa,bat,South Africa,,10.0,RD Rickelton
+1432231,Test,2024/25,,"England, South Africa","Mangaung Oval, Bloemfontein",Bloemfontein,England,bat,England,286.0,,LK Bell
+1433365,Test,2024,,"South Africa, West Indies","Queen's Park Oval, Port of Spain, Trinidad",Port of Spain,South Africa,bat,,,,KA Maharaj
+1433366,Test,2024,,"South Africa, West Indies","Providence Stadium, Guyana",Providence,South Africa,bat,South Africa,40.0,,PWA Mulder
+1433378,Test,2024/25,,"West Indies, Bangladesh","Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,Bangladesh,field,West Indies,201.0,,JP Greaves
+1433379,Test,2024/25,,"Bangladesh, West Indies","Sabina Park, Kingston, Jamaica",Kingston,Bangladesh,bat,Bangladesh,101.0,,Taijul Islam
+1434290,Test,2024,,"India, South Africa","MA Chidambaram Stadium, Chepauk, Chennai",Chennai,India,bat,India,,10.0,S Rana
+1439891,Test,2024/25,,"India, Bangladesh","MA Chidambaram Stadium, Chepauk, Chennai",Chennai,Bangladesh,field,India,280.0,,R Ashwin
+1439892,Test,2024/25,,"Bangladesh, India","Green Park, Kanpur",Kanpur,India,field,India,,7.0,YBK Jaiswal
+1439896,Test,2024/25,,"India, New Zealand","M Chinnaswamy Stadium, Bengaluru",Bengaluru,India,bat,New Zealand,,8.0,R Ravindra
+1439897,Test,2024/25,,"New Zealand, India","Maharashtra Cricket Association Stadium, Pune",Pune,New Zealand,bat,New Zealand,113.0,,MJ Santner
+1439898,Test,2024/25,,"New Zealand, India","Wankhede Stadium, Mumbai",Mumbai,New Zealand,bat,New Zealand,25.0,,AY Patel
+1442213,Test,2024,,"Pakistan, Bangladesh",Rawalpindi Cricket Stadium,Rawalpindi,Bangladesh,field,Bangladesh,,10.0,Mushfiqur Rahim
+1442214,Test,2024,,"Pakistan, Bangladesh",Rawalpindi Cricket Stadium,Rawalpindi,Bangladesh,field,Bangladesh,,6.0,Liton Das
+1442215,Test,2024/25,,"Pakistan, England",Multan Cricket Stadium,Multan,Pakistan,bat,England,47.0,,HC Brook
+1442216,Test,2024/25,,"Pakistan, England",Multan Cricket Stadium,Multan,Pakistan,bat,Pakistan,152.0,,Sajid Khan
+1442217,Test,2024/25,,"England, Pakistan",Rawalpindi Cricket Stadium,Rawalpindi,England,bat,Pakistan,,9.0,Saud Shakeel
+1442218,Test,2024/25,,"Pakistan, West Indies",Multan Cricket Stadium,Multan,Pakistan,bat,Pakistan,127.0,,Sajid Khan
+1442219,Test,2024/25,,"West Indies, Pakistan",Multan Cricket Stadium,Multan,West Indies,bat,West Indies,120.0,,JA Warrican
+1447096,Test,2024,,"Sri Lanka, New Zealand",Galle International Stadium,Galle,Sri Lanka,bat,Sri Lanka,63.0,,NGRP Jayasuriya
+1447097,Test,2024,,"Sri Lanka, New Zealand",Galle International Stadium,Galle,Sri Lanka,bat,Sri Lanka,154.0,,PHKD Mendis
+1448349,Test,2025,,"India, England","Headingley, Leeds",Leeds,England,field,England,,5.0,BM Duckett
+1448350,Test,2025,,"India, England","Edgbaston, Birmingham",Birmingham,England,field,India,336.0,,Shubman Gill
+1448351,Test,2025,,"England, India","Lord's, London",London,England,bat,England,22.0,,BA Stokes
+1448352,Test,2025,,"India, England","Old Trafford, Manchester",Manchester,England,field,,,,BA Stokes
+1448353,Test,2025,,"India, England","Kennington Oval, London",London,England,field,India,6.0,,Mohammed Siraj
+1449769,Test,2025,,"Australia, South Africa","Lord's, London",London,South Africa,field,South Africa,,5.0,AK Markram
+1453293,Test,2024/25,,"Bangladesh, South Africa","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,bat,South Africa,,7.0,K Verreynne
+1453294,Test,2024/25,,"South Africa, Bangladesh","Zahur Ahmed Chowdhury Stadium, Chattogram",Chattogram,South Africa,bat,South Africa,273.0,,T de Zorzi
+1459906,Test,2024/25,,"Australia, Sri Lanka",Galle International Stadium,Galle,Australia,bat,Australia,242.0,,UT Khawaja
+1459907,Test,2024/25,,"Sri Lanka, Australia",Galle International Stadium,Galle,Sri Lanka,bat,Australia,,9.0,AT Carey
+1467700,Test,2024/25,,"Ireland, Zimbabwe","Queens Sports Club, Bulawayo",Bulawayo,Ireland,bat,Ireland,63.0,,AR McBrine
+1472517,Test,2025,,"Australia, West Indies","Kensington Oval, Bridgetown, Barbados",Bridgetown,Australia,bat,Australia,159.0,,TM Head
+1472518,Test,2025,,"Australia, West Indies","National Cricket Stadium, St George's, Grenada",St George's,Australia,bat,Australia,133.0,,AT Carey
+1472519,Test,2025,,"Australia, West Indies","Sabina Park, Kingston, Jamaica",Kingston,Australia,bat,Australia,176.0,,MA Starc
+1476409,Test,2025,,"Bangladesh, Zimbabwe",Sylhet International Cricket Stadium,Sylhet,Bangladesh,bat,Zimbabwe,,3.0,B Muzarabani
+1476410,Test,2025,,"Zimbabwe, Bangladesh","Zahur Ahmed Chowdhury Stadium, Chattogram",Chattogram,Zimbabwe,bat,Bangladesh,106.0,,Mehedi Hasan Miraz
+1478863,Test,2025,,"South Africa, Zimbabwe","Queens Sports Club, Bulawayo",Bulawayo,South Africa,bat,South Africa,328.0,,LG Pretorius
+1478864,Test,2025,,"South Africa, Zimbabwe","Queens Sports Club, Bulawayo",Bulawayo,Zimbabwe,field,South Africa,236.0,,PWA Mulder
+1478872,Test,2025,,"Zimbabwe, New Zealand","Queens Sports Club, Bulawayo",Bulawayo,Zimbabwe,bat,New Zealand,,9.0,MJ Henry
+1478873,Test,2025,,"Zimbabwe, New Zealand","Queens Sports Club, Bulawayo",Bulawayo,Zimbabwe,bat,New Zealand,359.0,,DP Conway
+1479569,Test,2025/26,,"West Indies, India","Narendra Modi Stadium, Ahmedabad",Ahmedabad,West Indies,bat,India,140.0,,RA Jadeja
+1485503,Test,2025,,"Bangladesh, Sri Lanka",Galle International Stadium,Galle,Bangladesh,bat,,,,Nazmul Hossain Shanto
+1485504,Test,2025,,"Bangladesh, Sri Lanka","Sinhalese Sports Club Ground, Colombo",Colombo,Bangladesh,bat,Sri Lanka,78.0,,P Nissanka
+207334,Test,2005,,"West Indies, South Africa",Kensington Oval,Bridgetown,West Indies,bat,South Africa,86.0,,A Nel
+208321,Test,2005,,"South Africa, West Indies",Antigua Recreation Ground,St John's,South Africa,bat,,,,CH Gayle
+210366,Test,2005,,"Bangladesh, England",Riverside Ground,Chester-le-Street,England,field,England,27.0,,MJ Hoggard
+215253,Test,2005,,"New Zealand, Zimbabwe",Harare Sports Club,Harare,Zimbabwe,field,New Zealand,294.0,,DL Vettori
+216055,Test,2005,,"Zimbabwe, New Zealand",Queens Sports Club,Bulawayo,Zimbabwe,bat,New Zealand,46.0,,SE Bond
+216932,Test,2005,,"Australia, England","County Ground, New Road, Worcester",Worcester,England,field,England,,6.0,KH Brunt
+218813,Test,2005,,"Bangladesh, Sri Lanka",R.Premadasa Stadium,Colombo,Sri Lanka,field,Sri Lanka,96.0,,M Muralitharan
+219062,Test,2005,,"Zimbabwe, India",Queens Sports Club,Bulawayo,Zimbabwe,bat,India,90.0,,IK Pathan
+219612,Test,2005,,"Sri Lanka, Bangladesh",P Sara Oval,Colombo,Sri Lanka,bat,Sri Lanka,69.0,,TT Samaraweera
+221840,Test,2005/06,,"Australia, ICC World XI",Sydney Cricket Ground,Sydney,Australia,bat,Australia,210.0,,ML Hayden
+225164,Test,2006,,"England, India","Grace Road, Leicester",Leicester,England,bat,,,,
+225255,Test,2006,,"England, Pakistan",Lord's,London,England,bat,,,,Mohammad Yousuf
+225256,Test,2006,,"Pakistan, England",Old Trafford,Manchester,Pakistan,bat,England,120.0,,SJ Harmison
+225257,Test,2006,,"England, Pakistan",Headingley,Leeds,England,bat,England,167.0,,Younis Khan
+225258,Test,2006,,"England, Pakistan",Kennington Oval,London,Pakistan,field,England,,,
+225264,Test,2006,,"England, Sri Lanka",Lord's,London,England,bat,,,,DPMD Jayawardene
+225265,Test,2006,,"Sri Lanka, England",Edgbaston,Birmingham,Sri Lanka,bat,England,,6.0,KP Pietersen
+225266,Test,2006,,"Sri Lanka, England",Trent Bridge,Nottingham,Sri Lanka,bat,Sri Lanka,134.0,,M Muralitharan
+225443,Test,2005/06,,"Pakistan, England",Multan Cricket Stadium,Multan,Pakistan,bat,Pakistan,22.0,,Salman Butt
+226120,Test,2005/06,,"West Indies, Australia",Bellerive Oval,Hobart,West Indies,bat,Australia,,9.0,MEK Hussey
+226350,Test,2005/06,,"Pakistan, England",Iqbal Stadium,Faisalabad,Pakistan,bat,,,,Inzamam-ul-Haq
+226363,Test,2005/06,,"India, Sri Lanka",Sardar Patel Stadium,Ahmedabad,India,bat,India,259.0,,Harbhajan Singh
+226372,Test,2005/06,,"Australia, South Africa",Melbourne Cricket Ground,,Australia,bat,Australia,184.0,,MEK Hussey
+226373,Test,2005/06,,"South Africa, Australia",Sydney Cricket Ground,,South Africa,bat,Australia,,8.0,RT Ponting
+233797,Test,2005/06,,"Pakistan, India",Iqbal Stadium,Faisalabad,Pakistan,bat,,,,RP Singh
+234783,Test,2005/06,,"Pakistan, India",National Stadium,Karachi,India,field,Pakistan,341.0,,Kamran Akmal
+238167,Test,2005/06,,"Bangladesh, Sri Lanka",Zahur Ahmed Chowdhury Stadium,Chattogram,Bangladesh,bat,Sri Lanka,,8.0,Mohammad Ashraful
+238168,Test,2005/06,,"Bangladesh, Sri Lanka",Shaheed Chandu Stadium,Bogra,Bangladesh,bat,Sri Lanka,,10.0,WU Tharanga
+238171,Test,2005/06,,"Bangladesh, Australia",Khan Shaheb Osman Ali Stadium,Fatullah,Bangladesh,bat,Australia,,3.0,AC Gilchrist
+238180,Test,2005/06,,"New Zealand, West Indies",Eden Park,Auckland,West Indies,field,New Zealand,27.0,,SE Bond
+238186,Test,2005/06,,"England, India","Punjab Cricket Association IS Bindra Stadium, Mohali",Chandigarh,England,bat,India,,9.0,A Kumble
+238201,Test,2005/06,,"South Africa, Australia",Newlands,Cape Town,South Africa,bat,Australia,,7.0,SR Clark
+238202,Test,2005/06,,"Australia, South Africa",Kingsmead,Durban,Australia,bat,Australia,112.0,,SK Warne
+238203,Test,2005/06,,"South Africa, Australia",The Wanderers Stadium,Johannesburg,South Africa,bat,Australia,,2.0,B Lee
+238205,Test,2005/06,,"South Africa, New Zealand",SuperSport Park,Centurion,South Africa,bat,South Africa,128.0,,M Ntini
+238206,Test,2005/06,,"New Zealand, South Africa",Newlands,Cape Town,South Africa,field,,,,SP Fleming
+238207,Test,2005/06,,"New Zealand, South Africa",The Wanderers Stadium,Johannesburg,South Africa,field,South Africa,,4.0,GC Smith
+238217,Test,2005/06,,"Sri Lanka, Pakistan",Asgiriya Stadium,Kandy,Pakistan,field,Pakistan,,8.0,Mohammad Asif
+239025,Test,2005/06,,"England, India",Vidarbha C.A. Ground,Nagpur,England,bat,,,,MJ Hoggard
+239920,Test,2006,,"India, West Indies","Antigua Recreation Ground, St John's",Antigua,India,bat,,,,W Jaffer
+239921,Test,2006,,"India, West Indies","Daren Sammy National Cricket Stadium, Gros Islet",St Lucia,India,bat,,,,V Sehwag
+239922,Test,2006,,"West Indies, India","Warner Park, Basseterre",St Kitts,West Indies,bat,,,,D Ganga
+239923,Test,2006,,"India, West Indies","Sabina Park, Kingston",Jamaica,India,bat,India,49.0,,R Dravid
+249193,Test,2006,,"South Africa, Sri Lanka",Sinhalese Sports Club Ground,Colombo,South Africa,bat,Sri Lanka,153.0,,DPMD Jayawardene
+249194,Test,2006,,"South Africa, Sri Lanka",P Sara Oval,Colombo,South Africa,bat,Sri Lanka,,1.0,DPMD Jayawardene
+249215,Test,2006/07,,"India, South Africa",The Wanderers Stadium,Johannesburg,India,bat,India,123.0,,S Sreesanth
+249216,Test,2006/07,,"South Africa, India",Kingsmead,Durban,South Africa,bat,South Africa,174.0,,M Ntini
+249217,Test,2006/07,,"India, South Africa",Newlands,Cape Town,India,bat,South Africa,,5.0,GC Smith
+249222,Test,2006/07,,"Australia, England","Brisbane Cricket Ground, Woolloongabba",Brisbane,Australia,bat,Australia,277.0,,RT Ponting
+249223,Test,2006/07,,"England, Australia",Adelaide Oval,,England,bat,Australia,,6.0,RT Ponting
+249224,Test,2006/07,,"Australia, England",W.A.C.A. Ground,Perth,Australia,bat,Australia,206.0,,MEK Hussey
+249225,Test,2006/07,,"England, Australia",Melbourne Cricket Ground,,England,bat,Australia,99.0,,SK Warne
+249226,Test,2006/07,,"England, Australia",Sydney Cricket Ground,,England,bat,Australia,,10.0,SR Clark
+250666,Test,2006/07,,"South Africa, Pakistan",St George's Park,Port Elizabeth,South Africa,bat,Pakistan,,5.0,Inzamam-ul-Haq
+250667,Test,2006/07,,"Pakistan, South Africa",Newlands,Cape Town,South Africa,field,South Africa,,5.0,JH Kallis
+251485,Test,2006/07,,"Sri Lanka, New Zealand",AMI Stadium,Christchurch,Sri Lanka,bat,New Zealand,,5.0,SE Bond
+251486,Test,2006/07,,"Sri Lanka, New Zealand",Basin Reserve,Wellington,Sri Lanka,bat,Sri Lanka,217.0,,LPC Silva
+257765,Test,2006/07,,"West Indies, Pakistan",Gaddafi Stadium,Lahore,West Indies,bat,Pakistan,,9.0,Umar Gul
+257766,Test,2006/07,,"Pakistan, West Indies",Multan Cricket Stadium,,Pakistan,bat,,,,Mohammad Yousuf
+258459,Test,2007,,"England, West Indies",Lord's,London,West Indies,field,,,,AN Cook
+258460,Test,2007,,"England, West Indies",Headingley,Leeds,England,bat,England,283.0,,KP Pietersen
+258461,Test,2007,,"England, West Indies",Old Trafford,Manchester,England,bat,England,60.0,,MS Panesar
+258462,Test,2007,,"West Indies, England",Riverside Ground,Chester-le-Street,England,field,England,,7.0,S Chanderpaul
+258468,Test,2007,,"England, India",Lord's,London,England,bat,,,,KP Pietersen
+258469,Test,2007,,"England, India",Trent Bridge,Nottingham,India,field,India,,7.0,Z Khan
+258470,Test,2007,,"India, England",Kennington Oval,London,India,bat,,,,A Kumble
+282691,Test,2007,,"India, Bangladesh",Zahur Ahmed Chowdhury Stadium,Chattogram,India,bat,,,,Mashrafe Mortaza
+282692,Test,2007,,"India, Bangladesh","Shere Bangla National Stadium, Mirpur",Dhaka,Bangladesh,field,India,239.0,,Z Khan
+291222,Test,2007/08,,"Sri Lanka, England",Asgiriya Stadium,Kandy,Sri Lanka,bat,Sri Lanka,88.0,,KC Sangakkara
+291223,Test,2007/08,,"England, Sri Lanka",Sinhalese Sports Club Ground,Colombo,England,bat,,,,DPMD Jayawardene
+291224,Test,2007/08,,"Sri Lanka, England",Galle International Stadium,,England,field,,,,DPMD Jayawardene
+291338,Test,2007/08,,"Australia, Sri Lanka","Brisbane Cricket Ground, Woolloongabba",Brisbane,Sri Lanka,field,Australia,40.0,,B Lee
+291339,Test,2007/08,,"Australia, Sri Lanka",Bellerive Oval,Hobart,Australia,bat,Australia,96.0,,B Lee
+291351,Test,2007/08,,"Australia, India",Melbourne Cricket Ground,,Australia,bat,Australia,337.0,,ML Hayden
+291352,Test,2007/08,,"Australia, India",Sydney Cricket Ground,,Australia,bat,Australia,122.0,,A Symonds
+291353,Test,2007/08,,"Australia, India",Western Australia Cricket Association Ground,Perth,India,bat,India,72.0,,IK Pathan
+291354,Test,2007/08,,"Australia, India",Adelaide Oval,,India,bat,,,,SR Tendulkar
+293478,Test,2007,,"Bangladesh, Sri Lanka",Sinhalese Sports Club Ground,Colombo,Sri Lanka,field,Sri Lanka,234.0,,M Muralitharan
+293479,Test,2007,,"Bangladesh, Sri Lanka",P Sara Oval,Colombo,Sri Lanka,field,Sri Lanka,90.0,,KC Sangakkara
+293480,Test,2007,,"Bangladesh, Sri Lanka",Asgiriya Stadium,Kandy,Sri Lanka,field,Sri Lanka,193.0,,M Muralitharan
+296900,Test,2008,,"England, New Zealand",Lord's,London,England,field,,,,DL Vettori
+296901,Test,2008,,"England, New Zealand",Old Trafford,Manchester,New Zealand,bat,England,,6.0,MS Panesar
+296902,Test,2008,,"England, New Zealand",Trent Bridge,Nottingham,New Zealand,field,England,9.0,,JM Anderson
+296909,Test,2008,,"England, South Africa",Lord's,London,South Africa,field,,,,IR Bell
+296910,Test,2008,,"England, South Africa",Headingley,Leeds,South Africa,field,South Africa,,10.0,AG Prince
+296911,Test,2008,,"England, South Africa",Edgbaston,Birmingham,England,bat,South Africa,,5.0,GC Smith
+296912,Test,2008,,"England, South Africa",Kennington Oval,London,South Africa,bat,England,,6.0,KP Pietersen
+297806,Test,2007/08,,"Pakistan, India",Arun Jaitley Stadium,Delhi,Pakistan,bat,India,,6.0,A Kumble
+297807,Test,2007/08,,"India, Pakistan",Eden Gardens,Kolkata,India,bat,,,,W Jaffer
+297808,Test,2007/08,,"India, Pakistan",M.Chinnaswamy Stadium,Bengaluru,India,bat,,,,SC Ganguly
+298793,Test,2007/08,,"South Africa, New Zealand",The Wanderers Stadium,Johannesburg,South Africa,bat,South Africa,358.0,,DW Steyn
+298794,Test,2007/08,,"New Zealand, South Africa",SuperSport Park,Centurion,New Zealand,bat,South Africa,59.0,,DW Steyn
+298801,Test,2007/08,,"West Indies, South Africa",St George's Park,Port Elizabeth,South Africa,field,West Indies,128.0,,MN Samuels
+298802,Test,2007/08,,"South Africa, West Indies",Newlands,Cape Town,West Indies,bat,South Africa,,7.0,AG Prince
+298803,Test,2007/08,,"South Africa, West Indies",Kingsmead,Durban,South Africa,field,South Africa,100.0,,AG Prince
+299004,Test,2007/08,,"South Africa, Pakistan",National Stadium,Karachi,South Africa,bat,South Africa,160.0,,JH Kallis
+299005,Test,2007/08,,"South Africa, Pakistan",Gaddafi Stadium,Lahore,South Africa,bat,,,,JH Kallis
+300429,Test,2007/08,,"New Zealand, Bangladesh",University Oval,Dunedin,New Zealand,field,New Zealand,,9.0,JDP Oram
+300430,Test,2007/08,,"New Zealand, Bangladesh",Basin Reserve,Wellington,New Zealand,field,New Zealand,137.0,,DL Vettori
+300442,Test,2007/08,,"New Zealand, England",Seddon Park,Hamilton,New Zealand,bat,New Zealand,189.0,,DL Vettori
+300443,Test,2007/08,,"New Zealand, England",Basin Reserve,Wellington,New Zealand,field,England,126.0,,TR Ambrose
+300444,Test,2007/08,,"New Zealand, England",McLean Park,Napier,England,bat,England,121.0,,RJ Sidebottom
+312450,Test,2007/08,,"Australia, England","Bradman Oval, Bowral",Bowral,England,field,England,,6.0,IT Guha
+319132,Test,2007/08,,"West Indies, Sri Lanka",Providence Stadium,Guyana,Sri Lanka,bat,Sri Lanka,121.0,,WPUJC Vaas
+319133,Test,2007/08,,"West Indies, Sri Lanka","Queen's Park Oval, Port of Spain",Trinidad,West Indies,field,West Indies,,6.0,RR Sarwan
+319139,Test,2008,,"West Indies, Australia","Sabina Park, Kingston",Jamaica,Australia,bat,Australia,95.0,,SR Clark
+319140,Test,2008,,"West Indies, Australia","Sir Vivian Richards Stadium, North Sound",Antigua,Australia,bat,,,,S Chanderpaul
+319141,Test,2008,,"West Indies, Australia","Kensington Oval, Bridgetown",Barbados,West Indies,field,Australia,87.0,,SM Katich
+323947,Test,2007/08,,"Bangladesh, South Africa",Shere Bangla National Stadium,Mirpur,Bangladesh,bat,South Africa,,5.0,JH Kallis
+323948,Test,2007/08,,"Bangladesh, South Africa",Chittagong Divisional Stadium,,South Africa,bat,South Africa,205.0,,GC Smith
+332911,Test,2007/08,,"India, South Africa","MA Chidambaram Stadium, Chepauk",Chennai,South Africa,bat,,,,V Sehwag
+332912,Test,2007/08,,"India, South Africa","Sardar Patel Stadium, Motera",Ahmedabad,India,bat,South Africa,90.0,,AB de Villiers
+332913,Test,2007/08,,"India, South Africa",Green Park,Kanpur,South Africa,bat,India,,8.0,SC Ganguly
+343729,Test,2008,,"Sri Lanka, India",Sinhalese Sports Club Ground,Colombo,Sri Lanka,bat,Sri Lanka,239.0,,M Muralitharan
+343730,Test,2008,,"Sri Lanka, India",Galle International Stadium,,India,bat,India,170.0,,V Sehwag
+343731,Test,2008,,"Sri Lanka, India",P Saravanamuttu Stadium,Colombo,India,bat,Sri Lanka,,8.0,KC Sangakkara
+345669,Test,2008/09,,"India, Australia",M Chinnaswamy Stadium,Bangalore,Australia,bat,,,,Z Khan
+345670,Test,2008/09,,"India, Australia","Punjab Cricket Association Stadium, Mohali",Chandigarh,India,bat,India,320.0,,MS Dhoni
+345671,Test,2008/09,,"India, Australia",Feroz Shah Kotla,Delhi,India,bat,,,,VVS Laxman
+345672,Test,2008/09,,"India, Australia","Vidarbha Cricket Association Stadium, Jamtha",Nagpur,India,bat,India,172.0,,JJ Krejza
+345970,Test,2009,,"England, Australia",Sophia Gardens,Cardiff,England,bat,,,,RT Ponting
+345971,Test,2009,,"England, Australia",Lord's,London,England,bat,England,115.0,,A Flintoff
+345972,Test,2009,,"England, Australia",Edgbaston,Birmingham,Australia,bat,,,,MJ Clarke
+345973,Test,2009,,"England, Australia",Headingley,Leeds,England,bat,Australia,80.0,,MJ North
+345974,Test,2009,,"England, Australia",Kennington Oval,London,England,bat,England,197.0,,SCJ Broad
+350345,Test,2008/09,,"South Africa, Bangladesh",OUTsurance Oval,Bloemfontein,Bangladesh,field,South Africa,129.0,,GC Smith
+350346,Test,2008/09,,"South Africa, Bangladesh",SuperSport Park,Centurion,Bangladesh,bat,South Africa,48.0,,AG Prince
+350472,Test,2008/09,,"South Africa, Australia",New Wanderers Stadium,Johannesburg,Australia,bat,Australia,162.0,,MG Johnson
+350473,Test,2008/09,,"South Africa, Australia",Kingsmead,Durban,Australia,bat,Australia,175.0,,PJ Hughes
+350474,Test,2008/09,,"South Africa, Australia",Newlands,Cape Town,Australia,bat,South Africa,20.0,,PL Harris
+351679,Test,2008/09,,"Australia, New Zealand","Brisbane Cricket Ground, Woolloongabba",Brisbane,New Zealand,field,Australia,149.0,,MG Johnson
+351680,Test,2008/09,,"Australia, New Zealand",Adelaide Oval,,New Zealand,bat,Australia,62.0,,BJ Haddin
+351681,Test,2008/09,,"Australia, South Africa",Western Australia Cricket Association Ground,Perth,Australia,bat,South Africa,,6.0,AB de Villiers
+351682,Test,2008/09,,"Australia, South Africa",Melbourne Cricket Ground,,Australia,bat,South Africa,,9.0,DW Steyn
+351683,Test,2008/09,,"Australia, South Africa",Sydney Cricket Ground,,Australia,bat,Australia,103.0,,PM Siddle
+352661,Test,2008/09,,"West Indies, England","Sabina Park, Kingston",Jamaica,England,bat,West Indies,23.0,,JE Taylor
+352662,Test,2008/09,,"West Indies, England","Sir Vivian Richards Stadium, North Sound",Antigua,West Indies,field,,,,
+352663,Test,2008/09,,"West Indies, England","Kensington Oval, Bridgetown",Barbados,England,bat,,,,RR Sarwan
+352664,Test,2008/09,,"West Indies, England","Queen's Park Oval, Port of Spain",Trinidad,England,bat,,,,MJ Prior
+361050,Test,2008/09,,"India, England","MA Chidambaram Stadium, Chepauk",Chennai,England,bat,India,,6.0,V Sehwag
+361051,Test,2008/09,,"India, England","Punjab Cricket Association Stadium, Mohali",Chandigarh,India,bat,,,,G Gambhir
+361759,Test,2008/09,,"Bangladesh, New Zealand",Shere Bangla National Stadium,Mirpur,Bangladesh,field,,,,DL Vettori
+366628,Test,2008/09,,"New Zealand, India",Seddon Park,Hamilton,India,field,India,,10.0,SR Tendulkar
+366629,Test,2008/09,,"New Zealand, India",Basin Reserve,Wellington,New Zealand,field,,,,G Gambhir
+378751,Test,2008/09,,"Bangladesh, Sri Lanka",Chittagong Divisional Stadium,,Sri Lanka,bat,Sri Lanka,465.0,,TM Dilshan
+380712,Test,2009,,"England, West Indies",Lord's,London,West Indies,field,England,,10.0,GP Swann
+380713,Test,2009,,"England, West Indies",Riverside Ground,Chester-le-Street,England,bat,England,83.0,,JM Anderson
+383288,Test,2009,,"Australia, England","County Ground, New Road, Worcester",Worcester,Australia,bat,,,,JM Fields
+386496,Test,2008/09,,"New Zealand, India",McLean Park,Napier,New Zealand,bat,,,,JD Ryder
+387570,Test,2009/10,,"South Africa, England",SuperSport Park,Centurion,England,field,,,,GP Swann
+387571,Test,2009/10,,"South Africa, England",Kingsmead,Durban,South Africa,bat,England,98.0,,GP Swann
+387572,Test,2009/10,,"South Africa, England",Newlands,Cape Town,England,field,,,,GC Smith
+387573,Test,2009/10,,"South Africa, England",New Wanderers Stadium,Johannesburg,England,bat,South Africa,74.0,,"M Morkel, DW Steyn"
+388993,Test,2008/09,,"Pakistan, Sri Lanka",National Stadium,Karachi,Sri Lanka,bat,,,,Younis Khan
+388994,Test,2008/09,,"Pakistan, Sri Lanka",Gaddafi Stadium,Lahore,Pakistan,field,,,,
+390680,Test,2008/09,,"West Indies, England","Antigua Recreation Ground, St John's",Antigua,West Indies,field,,,,RR Sarwan
+401071,Test,2009,,"West Indies, Bangladesh","Arnos Vale Ground, Kingstown",St Vincent,Bangladesh,bat,Bangladesh,95.0,,Tamim Iqbal
+401072,Test,2009,,"West Indies, Bangladesh","National Cricket Stadium, St George's",Grenada,Bangladesh,field,Bangladesh,,4.0,Shakib Al Hasan
+403367,Test,2009,,"Sri Lanka, Pakistan",Galle International Stadium,,Pakistan,field,Sri Lanka,50.0,,HMRKB Herath
+403368,Test,2009,,"Sri Lanka, Pakistan",P Sara Oval,Colombo,Pakistan,bat,Sri Lanka,,7.0,"Fawad Alam, KMDN Kulasekara"
+403369,Test,2009,,"Sri Lanka, Pakistan",Sinhalese Sports Club Ground,Colombo,Sri Lanka,field,,,,KC Sangakkara
+403378,Test,2009,,"Sri Lanka, New Zealand",Galle International Stadium,,New Zealand,field,Sri Lanka,202.0,,TM Dilshan
+403379,Test,2009,,"Sri Lanka, New Zealand",Sinhalese Sports Club Ground,Colombo,Sri Lanka,bat,Sri Lanka,96.0,,DPMD Jayawardene
+406189,Test,2009/10,,"Australia, West Indies","Brisbane Cricket Ground, Woolloongabba",Brisbane,Australia,bat,Australia,65.0,,BW Hilfenhaus
+406190,Test,2009/10,,"Australia, West Indies",Adelaide Oval,,West Indies,bat,,,,CH Gayle
+406191,Test,2009/10,,"Australia, West Indies",Western Australia Cricket Association Ground,Perth,Australia,bat,Australia,35.0,,CH Gayle
+406199,Test,2009/10,,"Australia, Pakistan",Melbourne Cricket Ground,,Australia,bat,Australia,170.0,,SR Watson
+406200,Test,2009/10,,"Australia, Pakistan",Sydney Cricket Ground,,Australia,bat,Australia,36.0,,MEK Hussey
+406201,Test,2009/10,,"Australia, Pakistan",Bellerive Oval,Hobart,Australia,bat,Australia,231.0,,RT Ponting
+423778,Test,2009/10,,"New Zealand, Pakistan",University Oval,Dunedin,Pakistan,field,New Zealand,32.0,,SE Bond
+423779,Test,2009/10,,"New Zealand, Pakistan",Basin Reserve,Wellington,New Zealand,field,Pakistan,141.0,,Mohammad Asif
+423780,Test,2009/10,,"New Zealand, Pakistan",McLean Park,Napier,Pakistan,bat,,,,DL Vettori
+423786,Test,2009/10,,"New Zealand, Bangladesh",Seddon Park,Hamilton,Bangladesh,field,New Zealand,121.0,,MJ Guptill
+423789,Test,2009/10,,"New Zealand, Australia",Basin Reserve,Wellington,Australia,bat,Australia,,10.0,MJ Clarke
+423790,Test,2009/10,,"New Zealand, Australia",Seddon Park,Hamilton,Australia,bat,Australia,176.0,,MG Johnson
+426394,Test,2010,,"Australia, Pakistan",Lord's,London,Pakistan,field,Australia,150.0,,"SM Katich, Salman Butt"
+426395,Test,2010,,"Australia, Pakistan",Headingley,Leeds,Australia,bat,Pakistan,,3.0,"Mohammad Amir, SR Watson"
+426401,Test,2010,,"England, Bangladesh",Lord's,London,Bangladesh,field,England,,8.0,ST Finn
+426402,Test,2010,,"England, Bangladesh",Old Trafford,Manchester,England,bat,England,80.0,,IR Bell
+426413,Test,2010,,"England, Pakistan",Trent Bridge,Nottingham,England,bat,England,354.0,,JM Anderson
+426414,Test,2010,,"England, Pakistan",Edgbaston,Birmingham,Pakistan,bat,England,,9.0,GP Swann
+426415,Test,2010,,"England, Pakistan",Kennington Oval,London,England,bat,Pakistan,,4.0,Mohammad Amir
+426416,Test,2010,,"England, Pakistan",Lord's,London,Pakistan,field,England,225.0,,SCJ Broad
+426423,Test,2009/10,,"Bangladesh, England",Zohur Ahmed Chowdhury Stadium,Chittagong,Bangladesh,field,England,181.0,,GP Swann
+426424,Test,2009/10,,"Bangladesh, England",Shere Bangla National Stadium,Mirpur,Bangladesh,bat,England,,9.0,Shakib Al Hasan
+428749,Test,2010/11,,"Australia, England","Brisbane Cricket Ground, Woolloongabba",Brisbane,England,bat,,,,AN Cook
+428750,Test,2010/11,,"Australia, England",Adelaide Oval,,Australia,bat,England,71.0,,KP Pietersen
+428751,Test,2010/11,,"Australia, England",Western Australia Cricket Association Ground,Perth,England,field,Australia,267.0,,MG Johnson
+428752,Test,2010/11,,"Australia, England",Melbourne Cricket Ground,,England,field,England,157.0,,IJL Trott
+428753,Test,2010/11,,"Australia, England",Sydney Cricket Ground,,Australia,bat,England,83.0,,AN Cook
+430881,Test,2009/10,,"India, Sri Lanka","Sardar Patel Stadium, Motera",Ahmedabad,India,bat,,,,DPMD Jayawardene
+430882,Test,2009/10,,"India, Sri Lanka",Green Park,Kanpur,India,bat,India,144.0,,S Sreesanth
+430883,Test,2009/10,,"India, Sri Lanka",Brabourne Stadium,Mumbai,Sri Lanka,bat,India,24.0,,V Sehwag
+434256,Test,2009/10,,"Bangladesh, India",Zahur Ahmed Chowdhury Stadium,Chittagong,Bangladesh,field,India,113.0,,SR Tendulkar
+434257,Test,2009/10,,"Bangladesh, India",Shere Bangla National Stadium,Mirpur,Bangladesh,bat,India,,10.0,Z Khan
+439152,Test,2010,,"West Indies, South Africa","Queen's Park Oval, Port of Spain",Trinidad,South Africa,bat,South Africa,163.0,,DW Steyn
+439153,Test,2010,,"West Indies, South Africa","Warner Park, Basseterre",St Kitts,South Africa,bat,,,,S Chanderpaul
+439154,Test,2010,,"West Indies, South Africa","Kensington Oval, Bridgetown",Barbados,West Indies,bat,South Africa,,7.0,J Botha
+441825,Test,2009/10,,"India, South Africa","Vidarbha Cricket Association Stadium, Jamtha",Nagpur,South Africa,bat,South Africa,6.0,,HM Amla
+441826,Test,2009/10,,"India, South Africa",Eden Gardens,Kolkata,South Africa,bat,India,57.0,,HM Amla
+456669,Test,2010,,"Sri Lanka, India",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,,10.0,SL Malinga
+456670,Test,2010,,"Sri Lanka, India",Sinhalese Sports Club Ground,Colombo,Sri Lanka,bat,,,,KC Sangakkara
+456671,Test,2010,,"Sri Lanka, India",P Sara Oval,Colombo,Sri Lanka,bat,India,,5.0,VVS Laxman
+461571,Test,2010/11,,"Pakistan, South Africa",Dubai International Cricket Stadium,,South Africa,bat,,,,Younis Khan
+461572,Test,2010/11,,"Pakistan, South Africa",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,field,,,,AB de Villiers
+463146,Test,2010/11,,"South Africa, India",SuperSport Park,Centurion,South Africa,field,South Africa,25.0,,JH Kallis
+463147,Test,2010/11,,"South Africa, India",Kingsmead,Durban,South Africa,field,India,87.0,,VVS Laxman
+463148,Test,2010/11,,"South Africa, India",Newlands,Cape Town,India,field,,,,JH Kallis
+464526,Test,2010/11,,"India, Australia","Punjab Cricket Association Stadium, Mohali",Chandigarh,Australia,bat,India,,1.0,Z Khan
+464527,Test,2010/11,,"India, Australia",M Chinnaswamy Stadium,Bangalore,Australia,bat,India,,7.0,SR Tendulkar
+464531,Test,2010/11,,"India, New Zealand","Sardar Patel Stadium, Motera",Ahmedabad,India,bat,,,,Harbhajan Singh
+464532,Test,2010/11,,"India, New Zealand","Rajiv Gandhi International Stadium, Uppal",Hyderabad,New Zealand,bat,,,,BB McCullum
+464533,Test,2010/11,,"India, New Zealand","Vidarbha Cricket Association Stadium, Jamtha",Nagpur,New Zealand,bat,India,198.0,,R Dravid
+464987,Test,2010/11,,"Sri Lanka, West Indies",Galle International Stadium,,West Indies,bat,,,,CH Gayle
+464988,Test,2010/11,,"Sri Lanka, West Indies",R Premadasa Stadium,Colombo,Sri Lanka,bat,,,,KC Sangakkara
+464989,Test,2010/11,,"Sri Lanka, West Indies",Pallekele International Cricket Stadium,,Sri Lanka,field,,,,
+473921,Test,2010/11,,"New Zealand, Pakistan",Seddon Park,Hamilton,Pakistan,field,Pakistan,,10.0,Abdur Rehman
+473922,Test,2010/11,,"New Zealand, Pakistan",Basin Reserve,Wellington,New Zealand,bat,,,,Misbah-ul-Haq
+474463,Test,2011,,"England, Sri Lanka",Sophia Gardens,Cardiff,Sri Lanka,bat,England,14.0,,IJL Trott
+474464,Test,2011,,"England, Sri Lanka",Lord's,London,Sri Lanka,field,,,,TM Dilshan
+474465,Test,2011,,"England, Sri Lanka",The Rose Bowl,Southampton,England,field,,,,CT Tremlett
+474472,Test,2011,,"England, India",Lord's,London,India,field,England,196.0,,KP Pietersen
+474473,Test,2011,,"England, India",Trent Bridge,Nottingham,India,field,England,319.0,,SCJ Broad
+474474,Test,2011,,"England, India",Edgbaston,Birmingham,England,field,England,242.0,,AN Cook
+474475,Test,2011,,"England, India",Kennington Oval,London,England,bat,England,8.0,,IR Bell
+474625,Test,2010/11,,"England, Australia","Bankstown Oval, Sydney",Sydney,England,bat,Australia,,7.0,RM Farrell
+489218,Test,2011,,"West Indies, Pakistan",Providence Stadium,Guyana,West Indies,bat,West Indies,40.0,,DJG Sammy
+489219,Test,2011,,"West Indies, Pakistan","Warner Park, Basseterre",St Kitts,Pakistan,bat,Pakistan,196.0,,Taufeeq Umar
+489226,Test,2011,,"West Indies, India","Sabina Park, Kingston",Jamaica,India,bat,India,63.0,,R Dravid
+489227,Test,2011,,"West Indies, India","Kensington Oval, Bridgetown",Barbados,West Indies,field,,,,I Sharma
+489228,Test,2011,,"West Indies, India","Windsor Park, Roseau",Dominica,India,field,,,,S Chanderpaul
+514029,Test,2011/12,,"South Africa, Australia",Newlands,Cape Town,South Africa,field,South Africa,,8.0,VD Philander
+514030,Test,2011/12,,"South Africa, Australia",New Wanderers Stadium,Johannesburg,South Africa,bat,Australia,,2.0,PJ Cummins
+514032,Test,2011/12,,"South Africa, Sri Lanka",SuperSport Park,Centurion,South Africa,field,South Africa,81.0,,VD Philander
+514033,Test,2011/12,,"South Africa, Sri Lanka",Kingsmead,Durban,Sri Lanka,bat,Sri Lanka,208.0,,HMRKB Herath
+514034,Test,2011/12,,"South Africa, Sri Lanka",Newlands,Cape Town,Sri Lanka,field,South Africa,,10.0,JH Kallis
+516212,Test,2011,,"Sri Lanka, Australia",Galle International Stadium,,Australia,bat,Australia,125.0,,MEK Hussey
+516213,Test,2011,,"Sri Lanka, Australia",Pallekele International Cricket Stadium,,Sri Lanka,bat,,,,MEK Hussey
+516214,Test,2011,,"Sri Lanka, Australia",Sinhalese Sports Club Ground,Colombo,Sri Lanka,field,,,,MEK Hussey
+518947,Test,2011/12,,"Australia, New Zealand","Brisbane Cricket Ground, Woolloongabba",Brisbane,New Zealand,bat,Australia,,9.0,JL Pattinson
+518948,Test,2011/12,,"Australia, New Zealand",Bellerive Oval,Hobart,Australia,field,New Zealand,7.0,,DA Warner
+518950,Test,2011/12,,"Australia, India",Melbourne Cricket Ground,,Australia,bat,Australia,122.0,,JL Pattinson
+518951,Test,2011/12,,"Australia, India",Sydney Cricket Ground,,India,bat,Australia,68.0,,MJ Clarke
+518952,Test,2011/12,,"Australia, India",Western Australia Cricket Association Ground,Perth,Australia,field,Australia,37.0,,DA Warner
+518953,Test,2011/12,,"Australia, India",Adelaide Oval,,Australia,bat,Australia,298.0,,PM Siddle
+520591,Test,2011/12,,"New Zealand, Zimbabwe",McLean Park,Napier,Zimbabwe,field,New Zealand,301.0,,CS Martin
+520603,Test,2011/12,,"New Zealand, South Africa",University Oval,Dunedin,New Zealand,field,,,,GC Smith
+520604,Test,2011/12,,"New Zealand, South Africa",Seddon Park,Hamilton,South Africa,field,South Africa,,9.0,VD Philander
+520605,Test,2011/12,,"New Zealand, South Africa",Basin Reserve,Wellington,New Zealand,field,,,,M Morkel
+521225,Test,2011/12,,"Sri Lanka, England",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,75.0,,HMRKB Herath
+521226,Test,2011/12,,"Sri Lanka, England",P Sara Oval,Colombo,Sri Lanka,bat,England,,8.0,KP Pietersen
+522245,Test,2011,,"Zimbabwe, Bangladesh",Harare Sports Club,,Bangladesh,field,Zimbabwe,130.0,,BRM Taylor
+523731,Test,2011,,"Zimbabwe, Pakistan",Queens Sports Club,Bulawayo,Pakistan,field,Pakistan,,7.0,Mohammad Hafeez
+527017,Test,2011/12,,"Zimbabwe, New Zealand",Queens Sports Club,Bulawayo,New Zealand,bat,New Zealand,34.0,,DL Vettori
+530424,Test,2011/12,,"Pakistan, Sri Lanka",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,field,,,,KC Sangakkara
+530425,Test,2011/12,,"Pakistan, Sri Lanka",Dubai International Cricket Stadium,,Sri Lanka,bat,Pakistan,,9.0,Saeed Ajmal
+530426,Test,2011/12,,"Pakistan, Sri Lanka",Sharjah Cricket Stadium,,Sri Lanka,bat,,,,KC Sangakkara
+531628,Test,2011/12,,"England, Pakistan",Dubai International Cricket Stadium,,England,bat,Pakistan,,10.0,Saeed Ajmal
+531629,Test,2011/12,,"England, Pakistan",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,bat,Pakistan,72.0,,Abdur Rehman
+531630,Test,2011/12,,"England, Pakistan",Dubai International Cricket Stadium,,Pakistan,bat,Pakistan,71.0,,Azhar Ali
+531986,Test,2011/12,,"Bangladesh, West Indies",Zahur Ahmed Chowdhury Stadium,Chittagong,Bangladesh,bat,,,,Elias Sunny
+531987,Test,2011/12,,"Bangladesh, West Indies",Shere Bangla National Stadium,Mirpur,West Indies,bat,West Indies,229.0,,KA Edwards
+534205,Test,2012,,"England, West Indies",Lord's,London,England,field,England,,5.0,SCJ Broad
+534206,Test,2012,,"England, West Indies",Trent Bridge,Nottingham,West Indies,bat,England,,9.0,TT Bresnan
+534207,Test,2012,,"England, West Indies",Edgbaston,Birmingham,England,field,,,,TL Best
+534225,Test,2012,,"England, South Africa",Kennington Oval,London,England,bat,South Africa,12.0,,HM Amla
+534226,Test,2012,,"England, South Africa",Headingley,Leeds,England,field,,,,KP Pietersen
+534227,Test,2012,,"England, South Africa",Lord's,London,South Africa,bat,South Africa,51.0,,VD Philander
+535997,Test,2011/12,,"India, West Indies",Feroz Shah Kotla,Delhi,West Indies,bat,India,,5.0,R Ashwin
+535998,Test,2011/12,,"India, West Indies",Eden Gardens,Kolkata,India,bat,India,15.0,,VVS Laxman
+535999,Test,2011/12,,"India, West Indies",Wankhede Stadium,Mumbai,West Indies,bat,,,,R Ashwin
+538072,Test,2011/12,,"Bangladesh, Pakistan",Zahur Ahmed Chowdhury Stadium,Chittagong,Pakistan,field,Pakistan,184.0,,Younis Khan
+538073,Test,2011/12,,"Bangladesh, Pakistan",Shere Bangla National Stadium,Mirpur,Pakistan,field,Pakistan,,7.0,Shakib Al Hasan
+540176,Test,2011/12,,"West Indies, Australia","Kensington Oval, Bridgetown",Barbados,West Indies,bat,Australia,,3.0,RJ Harris
+540177,Test,2011/12,,"West Indies, Australia","Queen's Park Oval, Port of Spain",Trinidad,Australia,bat,,,,KAJ Roach
+540178,Test,2011/12,,"West Indies, Australia","Windsor Park, Roseau",Dominica,Australia,bat,Australia,75.0,,MS Wade
+560929,Test,2012,,"West Indies, New Zealand","Sir Vivian Richards Stadium, North Sound",Antigua,New Zealand,bat,West Indies,,9.0,SP Narine
+560930,Test,2012,,"West Indies, New Zealand","Sabina Park, Kingston",Jamaica,West Indies,field,West Indies,,5.0,MN Samuels
+562444,Test,2012,,"Sri Lanka, Pakistan",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,209.0,,KC Sangakkara
+562445,Test,2012,,"Sri Lanka, Pakistan",Sinhalese Sports Club Ground,Colombo,Sri Lanka,field,,,,Junaid Khan
+562446,Test,2012,,"Sri Lanka, Pakistan",Pallekele International Cricket Stadium,,Sri Lanka,field,,,,Asad Shafiq
+565806,Test,2012/13,,"India, England","Sardar Patel Stadium, Motera",Ahmedabad,India,bat,India,,9.0,CA Pujara
+565807,Test,2012/13,,"India, England",Wankhede Stadium,Mumbai,India,bat,England,,10.0,KP Pietersen
+565808,Test,2012/13,,"India, England",Eden Gardens,Kolkata,India,bat,England,,7.0,AN Cook
+565809,Test,2012/13,,"India, England","Vidarbha Cricket Association Stadium, Jamtha",Nagpur,England,bat,,,,JM Anderson
+565817,Test,2012,,"India, New Zealand","Rajiv Gandhi International Stadium, Uppal",Hyderabad,India,bat,India,115.0,,R Ashwin
+565818,Test,2012,,"India, New Zealand",M Chinnaswamy Stadium,Bangalore,New Zealand,bat,India,,5.0,V Kohli
+566921,Test,2013,,"England, New Zealand",Lord's,London,England,bat,England,170.0,,SCJ Broad
+566922,Test,2013,,"England, New Zealand",Headingley,Leeds,England,bat,England,247.0,,GP Swann
+566932,Test,2013,,"England, Australia",Trent Bridge,Nottingham,England,bat,England,14.0,,JM Anderson
+566933,Test,2013,,"England, Australia",Lord's,London,England,bat,England,347.0,,JE Root
+566934,Test,2013,,"England, Australia",Old Trafford,Manchester,Australia,bat,,,,MJ Clarke
+566935,Test,2013,,"England, Australia",Riverside Ground,Chester-le-Street,England,bat,England,74.0,,SCJ Broad
+566936,Test,2013,,"England, Australia",Kennington Oval,London,Australia,bat,,,,SR Watson
+567356,Test,2012/13,,"South Africa, New Zealand",Newlands,Cape Town,New Zealand,bat,South Africa,27.0,,VD Philander
+567357,Test,2012/13,,"South Africa, New Zealand",St George's Park,Port Elizabeth,South Africa,bat,South Africa,193.0,,DW Steyn
+567363,Test,2012/13,,"South Africa, Pakistan",New Wanderers Stadium,Johannesburg,South Africa,bat,South Africa,211.0,,DW Steyn
+567364,Test,2012/13,,"South Africa, Pakistan",Newlands,Cape Town,South Africa,field,South Africa,,4.0,RJ Peterson
+567365,Test,2012/13,,"South Africa, Pakistan",SuperSport Park,Centurion,South Africa,bat,South Africa,18.0,,KJ Abbott
+569243,Test,2012/13,,"New Zealand, England",University Oval,Dunedin,New Zealand,field,,,,
+569244,Test,2012/13,,"New Zealand, England",Basin Reserve,Wellington,New Zealand,field,,,,
+569245,Test,2012/13,,"New Zealand, England",Eden Park,Auckland,England,field,,,,
+573007,Test,2012/13,,"Australia, South Africa","Brisbane Cricket Ground, Woolloongabba",Brisbane,South Africa,bat,,,,MJ Clarke
+573008,Test,2012/13,,"Australia, South Africa",Adelaide Oval,,Australia,bat,,,,F du Plessis
+573009,Test,2012/13,,"Australia, South Africa",Western Australia Cricket Association Ground,Perth,South Africa,bat,South Africa,309.0,,HM Amla
+573011,Test,2012/13,,"Australia, Sri Lanka",Bellerive Oval,Hobart,Australia,bat,Australia,137.0,,PM Siddle
+573012,Test,2012/13,,"Australia, Sri Lanka",Melbourne Cricket Ground,,Sri Lanka,bat,Australia,201.0,,MG Johnson
+573013,Test,2012/13,,"Australia, Sri Lanka",Sydney Cricket Ground,,Australia,field,Australia,,5.0,JM Bird
+582192,Test,2012/13,,"Sri Lanka, New Zealand",Galle International Stadium,,New Zealand,bat,Sri Lanka,,10.0,HMRKB Herath
+582193,Test,2012/13,,"Sri Lanka, New Zealand",P Sara Oval,Colombo,New Zealand,bat,New Zealand,167.0,,LRPL Taylor
+587469,Test,2012/13,,"Bangladesh, West Indies",Shere Bangla National Stadium,Mirpur,West Indies,bat,West Indies,77.0,,KOA Powell
+587470,Test,2012/13,,"Bangladesh, West Indies",Sheikh Abu Naser Stadium,Khulna,Bangladesh,bat,West Indies,,10.0,MN Samuels
+592397,Test,2013/14,,"Australia, England","Brisbane Cricket Ground, Woolloongabba",Brisbane,Australia,bat,Australia,381.0,,MG Johnson
+592398,Test,2013/14,,"Australia, England",Adelaide Oval,,Australia,bat,Australia,218.0,,MG Johnson
+592399,Test,2013/14,,"Australia, England",Western Australia Cricket Association Ground,Perth,Australia,bat,Australia,150.0,,SPD Smith
+592400,Test,2013/14,,"Australia, England",Melbourne Cricket Ground,,Australia,field,Australia,,8.0,MG Johnson
+592401,Test,2013/14,,"Australia, England",Sydney Cricket Ground,,England,field,Australia,281.0,,RJ Harris
+593722,Test,2013,,"England, Australia",Sir Paul Getty's Ground,Wormsley,Australia,bat,,,,HC Knight
+593988,Test,2012/13,,"West Indies, Zimbabwe","Kensington Oval, Bridgetown",Barbados,Zimbabwe,bat,West Indies,,9.0,S Shillingford
+593989,Test,2012/13,,"West Indies, Zimbabwe","Windsor Park, Roseau",Dominica,West Indies,field,West Indies,65.0,,S Shillingford
+598812,Test,2012/13,,"India, Australia","MA Chidambaram Stadium, Chepauk",Chennai,Australia,bat,India,,8.0,MS Dhoni
+598813,Test,2012/13,,"India, Australia","Rajiv Gandhi International Stadium, Uppal",Hyderabad,Australia,bat,India,135.0,,CA Pujara
+598814,Test,2012/13,,"India, Australia","Punjab Cricket Association Stadium, Mohali",Chandigarh,Australia,bat,India,,6.0,S Dhawan
+598815,Test,2012/13,,"India, Australia",Feroz Shah Kotla,Delhi,Australia,bat,India,,6.0,RA Jadeja
+602472,Test,2012/13,,"Sri Lanka, Bangladesh",Galle International Stadium,,Sri Lanka,bat,,,,Mushfiqur Rahim
+602473,Test,2012/13,,"Sri Lanka, Bangladesh",R Premadasa Stadium,Colombo,Sri Lanka,field,Sri Lanka,,7.0,HMRKB Herath
+623576,Test,2013,,"Zimbabwe, Bangladesh",Harare Sports Club,,Bangladesh,field,Zimbabwe,335.0,,BRM Taylor
+623577,Test,2013,,"Zimbabwe, Bangladesh",Harare Sports Club,,Zimbabwe,field,Bangladesh,143.0,,Mushfiqur Rahim
+63963,Test,2001/02,,"England, India","M Chinnaswamy Stadium, Bangalore",Bengaluru,England,bat,,,,A Flintoff
+64012,Test,2002/03,,"Australia, England",Melbourne Cricket Ground,Melbourne,Australia,bat,Australia,,5.0,JL Langer
+64013,Test,2002/03,,"England, Australia",Sydney Cricket Ground,Sydney,England,bat,England,225.0,,MP Vaughan
+64022,Test,2002/03,,"South Africa, Pakistan","Kingsmead, Durban",Durban,Pakistan,field,South Africa,,10.0,JH Kallis
+64023,Test,2002/03,,"South Africa, Pakistan","Newlands, Cape Town",Cape Town,South Africa,bat,South Africa,142.0,,HH Gibbs
+64027,Test,2003,,"Australia, West Indies","Antigua Recreation Ground, St John's, Antigua",St John's,Australia,bat,West Indies,,3.0,S Chanderpaul
+64036,Test,2003,,"Bangladesh, Australia","Marrara Cricket Ground, Darwin",Darwin,Australia,field,Australia,132.0,,SR Waugh
+64038,Test,2003,,"South Africa, England","Edgbaston, Birmingham",Birmingham,South Africa,bat,,,,GC Smith
+64040,Test,2003,,"England, South Africa","Trent Bridge, Nottingham",Nottingham,England,bat,England,70.0,,RJ Kirtley
+64041,Test,2003,,"South Africa, England","Headingley, Leeds",Leeds,South Africa,bat,South Africa,191.0,,G Kirsten
+64042,Test,2003,,"South Africa, England","Kennington Oval, London",London,South Africa,bat,England,,9.0,ME Trescothick
+64045,Test,2003,,"Bangladesh, Pakistan",Multan Cricket Stadium,Multan,Bangladesh,bat,Pakistan,,1.0,Inzamam-ul-Haq
+64047,Test,2003/04,,"New Zealand, India","Punjab Cricket Association Stadium, Mohali, Chandigarh",Chandigarh,New Zealand,bat,,,,DR Tuffey
+64048,Test,2003/04,,"Australia, Zimbabwe","Western Australia Cricket Association Ground, Perth",Perth,Zimbabwe,field,Australia,175.0,,ML Hayden
+64049,Test,2003/04,,"Zimbabwe, Australia",Sydney Cricket Ground,Sydney,Zimbabwe,bat,Australia,,9.0,RT Ponting
+64050,Test,2003/04,,"South Africa, Pakistan","Gaddafi Stadium, Lahore",Lahore,South Africa,bat,Pakistan,,8.0,"Taufeeq Umar, Danish Kaneria"
+64051,Test,2003/04,,"South Africa, Pakistan","Iqbal Stadium, Faisalabad",Faisalabad,South Africa,bat,,,,"G Kirsten, Taufeeq Umar"
+64052,Test,2003/04,,"Bangladesh, England","Bangabandhu National Stadium, Dhaka",Dhaka,Bangladesh,bat,England,,7.0,SJ Harmison
+64053,Test,2003/04,,"England, Bangladesh","MA Aziz Stadium, Chittagong",Chattogram,Bangladesh,field,England,329.0,,RL Johnson
+64055,Test,2003/04,,"West Indies, Zimbabwe","Queens Sports Club, Bulawayo",Bulawayo,West Indies,bat,West Indies,128.0,,BC Lara
+64058,Test,2003/04,,"England, Sri Lanka","Sinhalese Sports Club Ground, Colombo",Colombo,England,bat,Sri Lanka,215.0,,TT Samaraweera
+64059,Test,2003/04,,"Australia, India","Brisbane Cricket Ground, Woolloongabba, Brisbane",Brisbane,India,field,,,,SC Ganguly
+64062,Test,2003/04,,"India, Australia",Sydney Cricket Ground,Sydney,India,bat,,,,SR Tendulkar
+64063,Test,2003/04,,"South Africa, West Indies","New Wanderers Stadium, Johannesburg",Johannesburg,South Africa,bat,South Africa,189.0,,M Ntini
+64071,Test,2003/04,,"Australia, Sri Lanka",Galle International Stadium,Galle,Australia,bat,Australia,197.0,,ML Hayden
+64075,Test,2003/04,,"South Africa, New Zealand",Eden Park,Auckland,New Zealand,field,New Zealand,,9.0,CS Martin
+64076,Test,2003/04,,"New Zealand, South Africa","Basin Reserve, Wellington",Wellington,South Africa,field,South Africa,,6.0,GC Smith
+64080,Test,2003/04,,"West Indies, England",Antigua Recreation Ground,St John's,West Indies,bat,,,,BC Lara
+64083,Test,2003/04,,"Pakistan, India",Rawalpindi Cricket Stadium,Rawalpindi,India,field,India,131.0,,R Dravid
+64094,Test,2004,,"England, West Indies",Edgbaston,Birmingham,England,bat,England,256.0,,A Flintoff
+64096,Test,2004,,"England, West Indies",Kennington Oval,London,England,bat,England,,10.0,SJ Harmison
+64100,Test,2004/05,,"Australia, India",MA Chidambaram Stadium,Chennai,Australia,bat,,,,A Kumble
+64102,Test,2004/05,,"India, Australia",Wankhede Stadium,Mumbai,India,bat,India,13.0,,M Kartik
+64104,Test,2004/05,,"New Zealand, Bangladesh",MA Aziz Stadium,Chattogram,New Zealand,bat,New Zealand,101.0,,SP Fleming
+64107,Test,2004/05,,"New Zealand, Australia",Brisbane Cricket Ground,Brisbane,New Zealand,bat,Australia,156.0,,MJ Clarke
+64108,Test,2004/05,,"Australia, New Zealand",Adelaide Oval,Adelaide,Australia,bat,Australia,213.0,,JL Langer
+64109,Test,2004/05,,"South Africa, India",Green Park,Kanpur,South Africa,bat,,,,AJ Hall
+64110,Test,2004/05,,"South Africa, India",Eden Gardens,Kolkata,South Africa,bat,India,,8.0,Harbhajan Singh
+64111,Test,2004/05,,"Bangladesh, India",Bangabandhu National Stadium,Dhaka,India,field,India,140.0,,IK Pathan
+64113,Test,2004/05,,"Australia, Pakistan",W.A.C.A. Ground,Perth,Pakistan,field,Australia,491.0,,JL Langer
+64118,Test,2004/05,,"South Africa, England",Newlands,Cape Town,South Africa,bat,South Africa,196.0,,JH Kallis
+64123,Test,2004/05,,"Zimbabwe, South Africa",Newlands,Cape Town,Zimbabwe,bat,South Africa,21.0,,JH Kallis
+64124,Test,2004/05,,"Zimbabwe, South Africa",SuperSport Park,Centurion,South Africa,field,South Africa,62.0,,M Zondeki
+64128,Test,2004/05,,"New Zealand, Australia",AMI Stadium,Christchurch,Australia,field,Australia,,9.0,AC Gilchrist
+64129,Test,2004/05,,"Australia, New Zealand",Basin Reserve,Wellington,New Zealand,field,,,,AC Gilchrist
+64134,Test,2004/05,,"Sri Lanka, New Zealand",Basin Reserve,Wellington,New Zealand,field,New Zealand,38.0,,L Vincent
+648665,Test,2013/14,,"South Africa, India",New Wanderers Stadium,Johannesburg,India,bat,,,,V Kohli
+648667,Test,2013/14,,"South Africa, India",Kingsmead,Durban,India,bat,South Africa,,10.0,DW Steyn
+648673,Test,2013/14,,"South Africa, Australia",SuperSport Park,Centurion,South Africa,field,Australia,281.0,,MG Johnson
+648675,Test,2013/14,,"South Africa, Australia",St George's Park,Port Elizabeth,South Africa,bat,South Africa,231.0,,JP Duminy
+648677,Test,2013/14,,"South Africa, Australia",Newlands,Cape Town,Australia,bat,Australia,245.0,,DA Warner
+649087,Test,2013/14,,"Pakistan, South Africa",Sheikh Zayed Stadium,Abu Dhabi,South Africa,bat,Pakistan,,7.0,Khurram Manzoor
+649089,Test,2013/14,,"Pakistan, South Africa",Dubai International Cricket Stadium,,Pakistan,bat,South Africa,92.0,,GC Smith
+657647,Test,2013/14,,"Pakistan, Sri Lanka",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,field,,,,AD Mathews
+657649,Test,2013/14,,"Pakistan, Sri Lanka",Dubai International Cricket Stadium,,Sri Lanka,field,Sri Lanka,,9.0,DPMD Jayawardene
+657651,Test,2013/14,,"Pakistan, Sri Lanka",Sharjah Cricket Stadium,,Sri Lanka,bat,Pakistan,,5.0,Azhar Ali
+659555,Test,2013,,"Zimbabwe, Pakistan",Harare Sports Club,,Zimbabwe,field,Pakistan,221.0,,Younis Khan
+659557,Test,2013,,"Zimbabwe, Pakistan",Harare Sports Club,,Zimbabwe,bat,Zimbabwe,24.0,,TL Chatara
+661679,Test,2013/14,,"New Zealand, West Indies",University Oval,Dunedin,West Indies,field,,,,LRPL Taylor
+661681,Test,2013/14,,"New Zealand, West Indies",Basin Reserve,Wellington,West Indies,field,New Zealand,73.0,,TA Boult
+661683,Test,2013/14,,"New Zealand, West Indies",Seddon Park,Hamilton,New Zealand,field,New Zealand,,8.0,LRPL Taylor
+667651,Test,2013/14,,"New Zealand, India",Eden Park,Auckland,India,field,New Zealand,40.0,,BB McCullum
+667653,Test,2013/14,,"New Zealand, India",Basin Reserve,Wellington,India,field,,,,BB McCullum
+667711,Test,2014,,"England, India",Trent Bridge,Nottingham,India,bat,,,,JM Anderson
+667713,Test,2014,,"England, India",Lord's,London,England,field,India,95.0,,I Sharma
+667715,Test,2014,,"England, India",The Rose Bowl,Southampton,England,bat,England,266.0,,JM Anderson
+667717,Test,2014,,"England, India",Old Trafford,Manchester,India,bat,England,54.0,,SCJ Broad
+667719,Test,2014,,"England, India",Kennington Oval,London,England,field,England,244.0,,JE Root
+667899,Test,2014,,"England, Sri Lanka",Lord's,London,Sri Lanka,field,,,,JE Root
+667901,Test,2014,,"England, Sri Lanka",Headingley,Leeds,England,field,Sri Lanka,100.0,,AD Mathews
+668949,Test,2013/14,,"Bangladesh, New Zealand",Zahur Ahmed Chowdhury Stadium,Chittagong,New Zealand,bat,,,,Sohag Gazi
+668951,Test,2013/14,,"Bangladesh, New Zealand",Shere Bangla National Stadium,Mirpur,Bangladesh,bat,,,,Mominul Haque
+67517,Test,2002/03,,"Australia, England","Bankstown Oval, Sydney",Sydney,England,field,,,,LC Pearson
+676525,Test,2013/14,,"India, West Indies",Eden Gardens,Kolkata,West Indies,bat,India,51.0,,RG Sharma
+676527,Test,2013/14,,"India, West Indies",Wankhede Stadium,Mumbai,India,field,India,126.0,,PP Ojha
+690347,Test,2013/14,,"Bangladesh, Sri Lanka",Shere Bangla National Stadium,Mirpur,Sri Lanka,field,Sri Lanka,248.0,,DPMD Jayawardene
+690349,Test,2013/14,,"Bangladesh, Sri Lanka",Zahur Ahmed Chowdhury Stadium,Chittagong,Sri Lanka,bat,,,,KC Sangakkara
+722329,Test,2014/15,,"South Africa, West Indies",SuperSport Park,Centurion,West Indies,field,South Africa,220.0,,HM Amla
+722331,Test,2014/15,,"South Africa, West Indies",St George's Park,Port Elizabeth,West Indies,field,,,,KC Brathwaite
+722333,Test,2014/15,,"South Africa, West Indies",Newlands,Cape Town,West Indies,bat,South Africa,,8.0,AB de Villiers
+722387,Test,2014,,"England, India",Sir Paul Getty's Ground,Wormsley,India,field,India,,6.0,JL Gunn
+727927,Test,2014/15,,"Australia, Pakistan",Dubai International Cricket Stadium,,Pakistan,bat,Pakistan,221.0,,Younis Khan
+727929,Test,2014/15,,"Australia, Pakistan",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,bat,Pakistan,356.0,,Misbah-ul-Haq
+730089,Test,2014,,"Sri Lanka, South Africa",Galle International Stadium,,South Africa,bat,South Africa,153.0,,DW Steyn
+730091,Test,2014,,"Sri Lanka, South Africa",Sinhalese Sports Club Ground,Colombo,Sri Lanka,bat,,,,DPMD Jayawardene
+730277,Test,2014,,"West Indies, New Zealand","Sabina Park, Kingston",Jamaica,New Zealand,bat,New Zealand,186.0,,MD Craig
+730279,Test,2014,,"West Indies, New Zealand","Queen's Park Oval, Port of Spain",Trinidad,New Zealand,bat,West Indies,,10.0,KC Brathwaite
+730281,Test,2014,,"West Indies, New Zealand","Kensington Oval, Bridgetown",Barbados,New Zealand,bat,New Zealand,53.0,,KS Williamson
+730295,Test,2014,,"West Indies, Bangladesh","Arnos Vale Ground, Kingstown",St Vincent,Bangladesh,field,West Indies,,10.0,KC Brathwaite
+730297,Test,2014,,"West Indies, Bangladesh","Beausejour Stadium, Gros Islet",St Lucia,Bangladesh,field,West Indies,296.0,,S Chanderpaul
+736435,Test,2014,,"Zimbabwe, South Africa",Harare Sports Club,,Zimbabwe,bat,South Africa,,9.0,DL Piedt
+742611,Test,2014/15,,"New Zealand, Pakistan",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,bat,Pakistan,248.0,,Rahat Ali
+742613,Test,2014/15,,"New Zealand, Pakistan",Dubai International Cricket Stadium,,New Zealand,bat,,,,LRPL Taylor
+742615,Test,2014/15,,"New Zealand, Pakistan",Sharjah Cricket Stadium,,Pakistan,bat,New Zealand,80.0,,MD Craig
+743939,Test,2015,,"England, New Zealand",Lord's,London,New Zealand,field,England,124.0,,BA Stokes
+743941,Test,2015,,"England, New Zealand",Headingley,Leeds,England,field,New Zealand,199.0,,BJ Watling
+743963,Test,2015,,"England, Australia",Sophia Gardens,Cardiff,England,bat,England,169.0,,JE Root
+743965,Test,2015,,"England, Australia",Lord's,London,Australia,bat,Australia,405.0,,SPD Smith
+743967,Test,2015,,"England, Australia",Edgbaston,Birmingham,Australia,bat,England,,8.0,ST Finn
+743969,Test,2015,,"England, Australia",Trent Bridge,Nottingham,England,field,England,78.0,,SCJ Broad
+743971,Test,2015,,"England, Australia",Kennington Oval,London,England,field,Australia,46.0,,SPD Smith
+745153,Test,2014,,"Sri Lanka, Pakistan",Galle International Stadium,,Pakistan,bat,Sri Lanka,,7.0,HMRKB Herath
+745155,Test,2014,,"Sri Lanka, Pakistan",Sinhalese Sports Club Ground,Colombo,Sri Lanka,bat,Sri Lanka,105.0,,HMRKB Herath
+749777,Test,2014/15,,"New Zealand, Sri Lanka",Hagley Oval,Christchurch,Sri Lanka,field,New Zealand,,8.0,BB McCullum
+749779,Test,2014/15,,"New Zealand, Sri Lanka",Basin Reserve,Wellington,Sri Lanka,field,New Zealand,193.0,,KS Williamson
+754737,Test,2014/15,,"Australia, India",Adelaide Oval,,Australia,bat,Australia,48.0,,NM Lyon
+754739,Test,2014/15,,"Australia, India","Brisbane Cricket Ground, Woolloongabba",Brisbane,India,bat,Australia,,4.0,SPD Smith
+754741,Test,2014/15,,"Australia, India",Melbourne Cricket Ground,,Australia,bat,,,,RJ Harris
+754743,Test,2014/15,,"Australia, India",Sydney Cricket Ground,,Australia,bat,,,,SPD Smith
+760781,Test,2014/15,,"Bangladesh, Zimbabwe",Shere Bangla National Stadium,Mirpur,Zimbabwe,bat,Bangladesh,,3.0,Taijul Islam
+760783,Test,2014/15,,"Bangladesh, Zimbabwe",Sheikh Abu Naser Stadium,Khulna,Bangladesh,bat,Bangladesh,162.0,,Shakib Al Hasan
+760785,Test,2014/15,,"Bangladesh, Zimbabwe",Zahur Ahmed Chowdhury Stadium,Chittagong,Bangladesh,bat,Bangladesh,186.0,,Mominul Haque
+766929,Test,2015,,"West Indies, England","Sir Vivian Richards Stadium, North Sound",Antigua,West Indies,field,,,,JO Holder
+766931,Test,2015,,"West Indies, England","National Cricket Stadium, St George's",Grenada,England,field,England,,9.0,JE Root
+766933,Test,2015,,"West Indies, England","Kensington Oval, Bridgetown",Barbados,England,bat,West Indies,,5.0,J Blackwood
+798375,Test,2015,,"England, Australia",St Lawrence Ground,Canterbury,Australia,bat,Australia,161.0,,JL Jonassen
+800461,Test,2015/16,,"South Africa, England",Kingsmead,Durban,South Africa,field,England,241.0,,MM Ali
+800463,Test,2015/16,,"South Africa, England",Newlands,Cape Town,England,bat,,,,BA Stokes
+800465,Test,2015/16,,"South Africa, England",New Wanderers Stadium,Johannesburg,South Africa,bat,England,,7.0,SCJ Broad
+800467,Test,2015/16,,"South Africa, England",SuperSport Park,Centurion,South Africa,bat,South Africa,280.0,,K Rabada
+810423,Test,2015,,"West Indies, Australia","Windsor Park, Roseau",Dominica,West Indies,bat,Australia,,9.0,AC Voges
+810425,Test,2015,,"West Indies, Australia","Sabina Park, Kingston",Jamaica,West Indies,field,Australia,277.0,,SPD Smith
+817213,Test,2015,,"Bangladesh, South Africa",Zahur Ahmed Chowdhury Stadium,Chittagong,South Africa,bat,,,,Mustafizur Rahman
+817215,Test,2015,,"Bangladesh, South Africa",Shere Bangla National Stadium,Mirpur,Bangladesh,bat,,,,Mushfiqur Rahim
+858493,Test,2015,,"Bangladesh, Pakistan",Sheikh Abu Naser Stadium,Khulna,Bangladesh,bat,,,,Tamim Iqbal
+858495,Test,2015,,"Bangladesh, Pakistan",Shere Bangla National Stadium,Mirpur,Bangladesh,field,Pakistan,328.0,,Azhar Ali
+860263,Test,2015,,"Sri Lanka, Pakistan",Galle International Stadium,,Pakistan,field,Pakistan,,10.0,Sarfraz Ahmed
+860265,Test,2015,,"Sri Lanka, Pakistan",P Sara Oval,Colombo,Pakistan,bat,Sri Lanka,,7.0,KTGD Prasad
+860267,Test,2015,,"Sri Lanka, Pakistan",Pallekele International Cricket Stadium,,Pakistan,field,Pakistan,,7.0,Younis Khan
+870729,Test,2015,,"Bangladesh, India",Khan Shaheb Osman Ali Stadium,Fatullah,India,bat,,,,S Dhawan
+892509,Test,2015/16,,"Australia, New Zealand","Brisbane Cricket Ground, Woolloongabba",Brisbane,Australia,bat,Australia,208.0,,DA Warner
+892511,Test,2015/16,,"Australia, New Zealand",Western Australia Cricket Association Ground,Perth,Australia,bat,,,,LRPL Taylor
+892513,Test,2015/16,,"Australia, New Zealand",Adelaide Oval,,New Zealand,bat,Australia,,3.0,JR Hazlewood
+892515,Test,2015/16,,"Australia, West Indies",Bellerive Oval,Hobart,Australia,bat,Australia,212.0,,AC Voges
+892517,Test,2015/16,,"Australia, West Indies",Melbourne Cricket Ground,,West Indies,field,Australia,177.0,,NM Lyon
+892519,Test,2015/16,,"Australia, West Indies",Sydney Cricket Ground,,West Indies,bat,,,,DA Warner
+895773,Test,2015,,"Sri Lanka, India",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,63.0,,LD Chandimal
+895775,Test,2015,,"Sri Lanka, India",P Sara Oval,Colombo,India,bat,India,278.0,,KL Rahul
+895777,Test,2015,,"Sri Lanka, India",Sinhalese Sports Club Ground,Colombo,Sri Lanka,field,India,117.0,,CA Pujara
+902635,Test,2015/16,,"England, Pakistan",Sheikh Zayed Stadium,Abu Dhabi,Pakistan,bat,,,,AN Cook
+902637,Test,2015/16,,"England, Pakistan",Dubai International Cricket Stadium,,Pakistan,bat,Pakistan,178.0,,Wahab Riaz
+902639,Test,2015/16,,"England, Pakistan",Sharjah Cricket Stadium,,Pakistan,bat,Pakistan,127.0,,Mohammad Hafeez
+903603,Test,2015/16,,"India, South Africa","Punjab Cricket Association Stadium, Mohali",Chandigarh,India,bat,India,108.0,,RA Jadeja
+903605,Test,2015/16,,"India, South Africa",M Chinnaswamy Stadium,Bangalore,India,field,,,,
+903607,Test,2015/16,,"India, South Africa","Vidarbha Cricket Association Stadium, Jamtha",Nagpur,India,bat,India,124.0,,R Ashwin
+903609,Test,2015/16,,"India, South Africa",Feroz Shah Kotla,Delhi,India,bat,India,337.0,,AM Rahane
+913613,Test,2016,,"England, Sri Lanka",Headingley,Leeds,Sri Lanka,field,England,88.0,,JM Bairstow
+913615,Test,2016,,"England, Sri Lanka",Riverside Ground,Chester-le-Street,England,bat,England,,9.0,JM Anderson
+913617,Test,2016,,"England, Sri Lanka",Lord's,London,England,bat,,,,JM Bairstow
+913641,Test,2016,,"England, Pakistan",Lord's,London,Pakistan,bat,Pakistan,75.0,,Yasir Shah
+913643,Test,2016,,"England, Pakistan",Old Trafford,Manchester,England,bat,England,330.0,,JE Root
+913645,Test,2016,,"England, Pakistan",Edgbaston,Birmingham,Pakistan,field,England,141.0,,MM Ali
+913647,Test,2016,,"England, Pakistan",Kennington Oval,London,England,bat,Pakistan,,10.0,Younis Khan
+914203,Test,2015/16,,"New Zealand, Sri Lanka",University Oval,Dunedin,Sri Lanka,field,New Zealand,122.0,,MJ Guptill
+914205,Test,2015/16,,"New Zealand, Sri Lanka",Seddon Park,Hamilton,New Zealand,field,New Zealand,,5.0,KS Williamson
+914237,Test,2015/16,,"New Zealand, Australia",Basin Reserve,Wellington,Australia,field,Australia,52.0,,AC Voges
+914239,Test,2015/16,,"New Zealand, Australia",Hagley Oval,Christchurch,Australia,field,Australia,,7.0,JA Burns
+915773,Test,2015/16,,"Sri Lanka, West Indies",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,6.0,,HMRKB Herath
+915775,Test,2015/16,,"Sri Lanka, West Indies",P Sara Oval,Colombo,Sri Lanka,bat,Sri Lanka,72.0,,TAM Siriwardana
+936127,Test,2016,,"South Africa, New Zealand",Kingsmead,Durban,South Africa,bat,,,,
+936129,Test,2016,,"South Africa, New Zealand",SuperSport Park,Centurion,New Zealand,field,South Africa,204.0,,Q de Kock
+936147,Test,2016/17,,"South Africa, Sri Lanka",St George's Park,Port Elizabeth,South Africa,bat,South Africa,206.0,,SC Cook
+936149,Test,2016/17,,"South Africa, Sri Lanka",Newlands,Cape Town,Sri Lanka,field,South Africa,282.0,,K Rabada
+936151,Test,2016/17,,"South Africa, Sri Lanka",New Wanderers Stadium,Johannesburg,South Africa,bat,South Africa,118.0,,JP Duminy
+995451,Test,2016,,"Sri Lanka, Australia",Pallekele International Cricket Stadium,,Sri Lanka,bat,Sri Lanka,106.0,,BKG Mendis
+995453,Test,2016,,"Sri Lanka, Australia",Galle International Stadium,,Sri Lanka,bat,Sri Lanka,229.0,,MDK Perera
+995455,Test,2016,,"Sri Lanka, Australia",Sinhalese Sports Club Ground,Colombo,Sri Lanka,bat,Sri Lanka,163.0,,HMRKB Herath
